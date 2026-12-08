@@ -888,7 +888,7 @@ msgstr "시스템 설정 초기화"
 
 msgctxt "#32325"
 msgid "Reset @DISTRONAME@ to defaults"
-msgstr "@DISTRONNAME@ 기본 값으로 초기화"
+msgstr "@DISTRONAME@ 기본 값으로 초기화"
 
 msgctxt "#32326"
 msgid "Are you sure?"
