@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: LibreELEC Settings Add-on\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2026-04-03 11:19+0000\n"
+"PO-Revision-Date: 2026-12-20 11:37+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-services/service-libreelec-settings/es_es/>\n"
 "Language: es_es\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "@DISTRONAME@ Configuration"
@@ -32,7 +32,7 @@ msgstr "Configuración de @DISTRONAME@"
 
 msgctxt "Addon Description"
 msgid "Use this addon to manage @DISTRONAME@ services, updates, networking, bluetooth, backups, and other OS settings."
-msgstr "Usa este add-on para administrar el sistema @DISTRONAME@. Desde aquí podrás controlar el sistema al completo (Conexiones de red, teclado, acceso remoto, samba y SSH)"
+msgstr "Permite administrar los servicios, las actualizaciones, la red, el bluetooth, las copias de seguridad y otros ajustes del sistema operativo de @DISTRONAME@."
 
 msgctxt "#600"
 msgid "@DISTRONAME@ Settings"
@@ -72,7 +72,7 @@ msgstr "Arquitectura: "
 
 msgctxt "#609"
 msgid "LibreELEC is created by a global team of Linux and Kodi enthusiasts who contribute time and effort to manage the project, write code, and provide support. We have fun making it. We hope you have fun using it!"
-msgstr "LibreELEC se ha creado por un equipo internacional de entusiastas de Linux y Kodi, quienes contribuyen con tiempo y esfuerzo a gestionar el proyecto, escribir el código y dar soporte. Nosotros nos divertimos haciéndolo. ¡Esperamos que te diviertas utilizándolo!"
+msgstr "LibreELEC se ha creado por un equipo internacional de entusiastas de Linux y Kodi, quienes contribuyen con tiempo y esfuerzo a gestionar el proyecto, escribir el código y dar soporte. Nosotros nos divertimos haciéndolo. ¡Esperamos que sea divertido utilizarlo!"
 
 msgctxt "#610"
 msgid "[B]Support[/B] is provided via our forum:[CR]https://forum.libreelec.tv[CR][CR][B]Documentation[/B] can be read in our wiki:[CR]https://libreelec.wiki[CR][CR][B]Code[/B] can be found on GitHub:[CR]https://github.com/LibreELEC[CR][CR][B]Donations[/B] towards project expenses are accepted via OpenCollective:[CR]https://opencollective.com/libreelec/donate"
@@ -112,7 +112,7 @@ msgstr "Elegir la zona horaria de este dispositivo."
 
 msgctxt "#710"
 msgid "Configure the Hostname of your @DISTRONAME@ system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
-msgstr "Configura el nombre de host de tu sistema @DISTRONAME@. Este será utilizado para el \\\\hostname del HTPC en Windows y el nombre del servidor SMB en el Finder de Mac OS"
+msgstr "Configura el nombre de host del sistema @DISTRONAME@. Este será utilizado para el \\\\hostname del HTPC en Windows y el nombre del servidor SMB en el Finder de Mac OS"
 
 msgctxt "#711"
 msgid "Configure the 1st keyboard software layout"
@@ -144,7 +144,7 @@ msgstr "Envía los archivos de la configuración de arranque de /flash, archivo 
 
 msgctxt "#720"
 msgid "Set to ON to enable the Bluetooth service"
-msgstr "Activa esta función para habilitar el servicio Bluetooth"
+msgstr "Activar para habilitar el servicio Bluetooth"
 
 msgctxt "#722"
 msgid "Create a tar archive containing all @DISTRONAME@ and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
@@ -160,7 +160,7 @@ msgid ""
 "Permanently reset @DISTRONAME@ configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
 msgstr ""
 "[COLOR FF00FF00]SOFT RESET[/COLOR]\n"
-"Restaura permanentemente @DISTRONAME@ a los valores por defecto (la configuración de Kodi incluyendo tu biblioteca. Tu colección, música/vídeos/etc no será tocada)"
+"Restaura permanentemente @DISTRONAME@ a los valores por defecto (también restablece Kodi a los valores por defecto, incluida la colección; el contenido -música, vídeos, etc.- no se modifica)"
 
 msgctxt "#725"
 msgid ""
@@ -168,23 +168,23 @@ msgid ""
 "Permanently reset @DISTRONAME@ and Kodi configuration to defaults (everything in your storage partition will be deleted)"
 msgstr ""
 "[COLOR FFFF0000]HARD RESET[/COLOR]\n"
-"Restaura permanentemente @DISTRONAME@ y Kodi a los valores por defecto (todos los datos en tu partición de almacenamiento serán eliminados)"
+"Restaura permanentemente @DISTRONAME@ y Kodi a los valores por defecto (todos los datos en la partición de almacenamiento serán eliminados)"
 
 msgctxt "#726"
 msgid "Enable or disable support for Wireless (WLAN) networks"
-msgstr "Activa o desactiva el soporte para redes inalámbricas (WLAN)"
+msgstr "Activar o desactivar el soporte para redes inalámbricas (WLAN)"
 
 msgctxt "#727"
 msgid "Enable a 'tethered' Wireless Access Point. This requires your wireless card (and driver) to support bridging and access point mode. Not all cards are capable."
-msgstr "Activa un punto de acceso inalámbrico. Esto requiere que su tarjeta inalámbrica (y su controlador) admitan el modo puente y punto de acceso. No todas las tarjetas son compatibles."
+msgstr "Activar un punto de acceso inalámbrico 'tethered'. Requiere que la tarjeta inalámbrica (y su controlador) admitan el modo puente y punto de acceso. No todas las tarjetas son compatibles."
 
 msgctxt "#728"
 msgid "Configure the Access Point SSID"
-msgstr "Configurar el SSID del punto de acceso"
+msgstr "Configurar el SSID del Punto de Acceso"
 
 msgctxt "#729"
 msgid "Configure the Access Point Passphrase"
-msgstr "Configurar la contraseña del punto de acceso"
+msgstr "Configurar la Contraseña del Punto de Acceso"
 
 msgctxt "#730"
 msgid "Enable or disable support for Wired (Ethernet) networks"
@@ -212,11 +212,11 @@ msgstr "Segundos restantes para establecer la conexión de red."
 
 msgctxt "#738"
 msgid "Set to ON to enable the embedded Samba (SMB) filesharing service"
-msgstr "Activa esta función para habilitar el servicio de compartición de archivos Samba (SMB)"
+msgstr "Activar para habilitar el servicio de compartición de archivos Samba (SMB)"
 
 msgctxt "#739"
 msgid "Set to ON to require username/password access to local Samba fileshares"
-msgstr "Activa esta función para solicitar usuario y contraseña para acceder a los archivos compartidos por Samba"
+msgstr "Activar para solicitar usuario y contraseña para acceder a los archivos compartidos por Samba"
 
 msgctxt "#740"
 msgid "Set the username for Samba sharing"
@@ -228,19 +228,19 @@ msgstr "Asignar contraseña para compartir por Samba"
 
 msgctxt "#742"
 msgid "Set to ON to enable the embedded SSH server. The SSH console can be accessed with username 'root' and password '@ROOT_PASSWORD@'."
-msgstr "Activa esta función para habilitar el servidor SSH. Se puede acceder a la consola SSH con el nombre de usuario 'root' y la contraseña '@ROOT_PASSWORD@'."
+msgstr "Activar para habilitar el servidor SSH. Se puede acceder a la consola SSH con el nombre de usuario 'root' y la contraseña '@ROOT_PASSWORD@'."
 
 msgctxt "#743"
 msgid "Set to ON if you have copied private SSH keys to your HTPC and would like to improve security by disabling SSH username and password authentication."
-msgstr "Activa esta función si has copiado las claves SSH a tu HTPC y te gustaría deshabilitar la autenticación por usuario y contraseña para aumentar la seguridad."
+msgstr "Activar si se han copiado claves SSH privadas al HTPC y se quiere deshabilitar la autenticación por usuario y contraseña para aumentar la seguridad."
 
 msgctxt "#744"
 msgid "Set to ON to enable the Avahi (Zeroconf/Bonjour) network discovery service"
-msgstr "Activa esta función para habilitar el servicio de descubrimiento de redes Avahi (Zeroconf/Bonjour)"
+msgstr "Activar para habilitar el servicio de descubrimiento de redes Avahi (Zeroconf/Bonjour)"
 
 msgctxt "#745"
 msgid "Set to ON to enable the cron daemon"
-msgstr "Activa esta función para habilitar el demonio cron"
+msgstr "Activar para habilitar el demonio cron"
 
 msgctxt "#746"
 msgid "Set the password for SSH"
@@ -256,7 +256,7 @@ msgstr "Cambiar el PIN de bloqueo para acceder a los ajustes de @DISTRONAME@"
 
 msgctxt "#749"
 msgid "Overrride the Wireless Regulatory Domain so radio properties (channels and transmit power) comply with local laws or match the country configuration of your router."
-msgstr "Anular el dominio regulador inalámbrico para que las propiedades de radio (canales y potencia de transmisión) cumplan con las leyes locales o coincidan con la configuración del país de tu router."
+msgstr "Anular el dominio regulador inalámbrico para que las propiedades de radio (canales y potencia de transmisión) cumplan con las leyes locales o coincidan con la configuración del país del router."
 
 msgctxt "#750"
 msgid "750"
@@ -264,11 +264,11 @@ msgstr "750"
 
 msgctxt "#751"
 msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to @DISTRONAME@."
-msgstr "Con la transferencia de archivos OBEX usted puede enviar archivos (vídeo/imágenes) por Bluetooth a @DISTRONAME@."
+msgstr "Con la transferencia de archivos OBEX se pueden enviar archivos (vídeo/imágenes) por Bluetooth a @DISTRONAME@."
 
 msgctxt "#752"
 msgid "Here you can set the folder location where OBEX file transfer should store incoming files"
-msgstr "Aquí puedes configurar la ubicación en donde se almacenarán los archivos enviados por OBEX"
+msgstr "Aquí se puede configurar la ubicación en donde se almacenarán los archivos enviados por OBEX"
 
 msgctxt "#753"
 msgid "Configure the 1st keyboard software Variant"
@@ -304,7 +304,7 @@ msgstr "Habilita esta función para ingresar una URL de actualización personali
 
 msgctxt "#762"
 msgid "Enter a custom update url (url should be the root of the update files)"
-msgstr "Introduzca una URL de actualización personalizada (la URL debe ser la raíz del archivo de actualización)"
+msgstr "Introducir una URL de actualización personalizada (la URL debe ser la raíz del archivo de actualización)"
 
 msgctxt "#770"
 msgid "Select an available version"
@@ -312,15 +312,15 @@ msgstr "Seleccionar una versión disponible"
 
 msgctxt "#771"
 msgid "The firewall blocks unwanted network traffic. Home (default) allows traffic from private network ranges (192.168.x.x, 172.16.x.x and 10.x.x.x) only. Public blocks all traffic from all networks. Custom uses rules in /storage/.config/iptables. Off disables the firewall."
-msgstr "El cortafuegos bloquea el tráfico de red no deseado. Hogar (predeterminado) solo permite el tráfico de rangos de red privada (192.168.x.x, 172.16.x.x y 10.x.x.x). Público bloquea todo el tráfico de todas las redes. Personalizado usa reglas en /storage/.config/iptables. Apagado deshabilita el cortafuegos."
+msgstr "El cortafuegos bloquea el tráfico de red no deseado. Hogar (por defecto) solo permite el tráfico de rangos de red privada (192.168.x.x, 172.16.x.x y 10.x.x.x). Público bloquea todo el tráfico de todas las redes. Personalizado usa reglas en /storage/.config/iptables. Apagado deshabilita el cortafuegos."
 
 msgctxt "#772"
 msgid "Checking for a new version will submit the installed Distribution, Project, CPU Arch and Version to the update server. This data is also used to report basic statistics for the project. To continue checking for updates while opting-out of stats reporting, disable this option."
-msgstr "Al buscar una nueva versión, se enviarán la distribución, el proyecto, la arquitectura de CPU y la versión instaladas al servidor de actualizaciones. Estos datos también se utilizan para generar informes de estadísticas básicas del proyecto. Para continuar buscando actualizaciones y al mismo tiempo optar por no recibir informes de estadísticas, desactive esta opción."
+msgstr "Al buscar una nueva versión, se enviarán la distribución, el proyecto, la arquitectura de CPU y la versión instaladas al servidor de actualizaciones. Estos datos también se utilizan para generar informes de estadísticas básicas del proyecto. Para continuar buscando actualizaciones y al mismo tiempo optar por no recibir informes de estadísticas, desactivar esta opción."
 
 msgctxt "#773"
 msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the LibreELEC device connection context menu."
-msgstr "Establezca el tiempo de espera de inactividad (en minutos) antes de que se desconecten los dispositivos (el valor predeterminado es 0 para que no haya tiempo de espera). Se aplica a los dispositivos en los que se ha activado \"Activar modo en espera\" en el menú contextual de conexión de dispositivos de LibreELEC."
+msgstr "Establezca el tiempo de espera de inactividad (en minutos) antes de que se desconecten los dispositivos (el valor por defecto es 0 para que no haya tiempo de espera). Se aplica a los dispositivos en los que se ha activado \"Activar modo en espera\" en el menú contextual de conexión de dispositivos de LibreELEC."
 
 msgctxt "#32001"
 msgid "Services"
@@ -344,51 +344,51 @@ msgstr "Teclado"
 
 msgctxt "#32010"
 msgid "Keyboard Layout"
-msgstr "Disposición de teclado"
+msgstr "Disposición de Teclado"
 
 msgctxt "#32012"
 msgid "Select Action"
-msgstr "Seleccionar acción"
+msgstr "Seleccionar Acción"
 
 msgctxt "#32013"
 msgid "OS Updates"
-msgstr "Actualizaciones de sistema operativo"
+msgstr "Actualizaciones de Sistema Operativo"
 
 msgctxt "#32014"
 msgid "Automatic Updates"
-msgstr "Actualizaciones automáticas"
+msgstr "Actualizaciones Automáticas"
 
 msgctxt "#32015"
 msgid "Update Channel"
-msgstr "Actualizar canal"
+msgstr "Canal de Actualización"
 
 msgctxt "#32016"
 msgid "Show Custom Channels"
-msgstr "Mostrar canales personalizados"
+msgstr "Mostrar Canales Personalizados"
 
 msgctxt "#32017"
 msgid "  - Custom Channel 1"
-msgstr "  - Canal personalizado 1"
+msgstr "  - Canal Personalizado 1"
 
 msgctxt "#32018"
 msgid "  - Custom Channel 2"
-msgstr "  - Canal personalizado 2"
+msgstr "  - Canal Personalizado 2"
 
 msgctxt "#32019"
 msgid "  - Custom Channel 3"
-msgstr "  - Canal personalizado 3"
+msgstr "  - Canal Personalizado 3"
 
 msgctxt "#32020"
 msgid "Available Versions"
-msgstr "Versiones disponibles"
+msgstr "Versiones Disponibles"
 
 msgctxt "#32021"
 msgid "Submit Statistics"
-msgstr "Enviar estadísticas"
+msgstr "Enviar Estadísticas"
 
 msgctxt "#32022"
 msgid "Firmware Updates"
-msgstr "Actualizaciones de firmware"
+msgstr "Actualizaciones de Firmware"
 
 msgctxt "#32023"
 msgid "Updating will occur once the system is rebooted."
@@ -400,7 +400,7 @@ msgstr "Bootloader EEPROM"
 
 msgctxt "#32025"
 msgid "Update the Raspberry Pi Bootloader EEPROM to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr "Actualiza el cargador de arranque EEPROM de la Raspberry Pi a la última versión. Esta opción se deshabilita automáticamente después de reiniciar. Reinicia el sistema para aplicar la actualización."
+msgstr "Actualiza el cargador de arranque EEPROM de la Raspberry Pi a la última versión. Esta opción se deshabilita automáticamente después de reiniciar. Reiniciar el sistema para aplicar la actualización."
 
 msgctxt "#32026"
 msgid "VIA USB3 Firmware"
@@ -408,7 +408,7 @@ msgstr "Firmware VIA USB3"
 
 msgctxt "#32027"
 msgid "Update the Raspberry Pi VIA USB3 firmware to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr "Actualiza el firmware VIA USB3 de la Raspberry Pi a la última versión. Esta opción se deshabilita automáticamente después de reiniciar. Reinicia el sistema para aplicar la actualización."
+msgstr "Actualiza el firmware VIA USB3 de la Raspberry Pi a la última versión. Esta opción se deshabilita automáticamente después de reiniciar. Reiniciar el sistema para aplicar la actualización."
 
 msgctxt "#32028"
 msgid "update from %s to %s"
@@ -420,11 +420,11 @@ msgstr "actualizado: %s"
 
 msgctxt "#32031"
 msgid "Working..."
-msgstr ""
+msgstr "Trabajando..."
 
 msgctxt "#32032"
 msgid "Firmware is up to date."
-msgstr ""
+msgstr "El firmware está actualizado."
 
 msgctxt "#32100"
 msgid "Connections"
@@ -436,11 +436,11 @@ msgstr "Red"
 
 msgctxt "#32102"
 msgid "Wireless Networks"
-msgstr "Redes inalámbricas"
+msgstr "Redes Inalámbricas"
 
 msgctxt "#32103"
 msgid "Wired Networks"
-msgstr "Redes cableadas"
+msgstr "Redes Cableadas"
 
 msgctxt "#32105"
 msgid "Active"
@@ -456,11 +456,11 @@ msgstr "Contraseña"
 
 msgctxt "#32108"
 msgid "Enable 'tethered' Wireless Access Point"
-msgstr "Activar punto de acceso inalámbrico"
+msgstr "Activar Punto de Acceso Inalámbrico 'tethered'"
 
 msgctxt "#32109"
 msgid "Connect Automatically"
-msgstr "Conectar automáticamente"
+msgstr "Conectar Automáticamente"
 
 msgctxt "#32110"
 msgid "Connection"
@@ -476,7 +476,7 @@ msgstr "IPv6"
 
 msgctxt "#32113"
 msgid "IP Address Method"
-msgstr "Configuración de dirección IP"
+msgstr "Configuración de Dirección IP"
 
 msgctxt "#32114"
 msgid "IP Address"
@@ -484,15 +484,15 @@ msgstr "Dirección IP"
 
 msgctxt "#32115"
 msgid "Subnet Mask"
-msgstr "Máscara de subred"
+msgstr "Máscara de Subred"
 
 msgctxt "#32116"
 msgid "Default Gateway"
-msgstr "Puerta de enlace por defecto"
+msgstr "Puerta de Enlace por Defecto"
 
 msgctxt "#32117"
 msgid "Prefix Length"
-msgstr "Longitud prefijo de red"
+msgstr "Longitud Prefijo de Red"
 
 msgctxt "#32118"
 msgid "Privacy"
@@ -572,15 +572,15 @@ msgstr "Par"
 
 msgctxt "#32146"
 msgid "Hidden Network Name"
-msgstr "Nombre de red oculta"
+msgstr "Nombre de Red Oculta"
 
 msgctxt "#32147"
 msgid "Wireless Network Passphrase"
-msgstr "Contraseña de red"
+msgstr "Contraseña de Red"
 
 msgctxt "#32148"
 msgid "Wireless Network Username"
-msgstr "Usuario de red inalámbrica"
+msgstr "Usuario de Red Inalámbrica"
 
 msgctxt "#32150"
 msgid "Edit"
@@ -612,15 +612,15 @@ msgstr "Velocidad de extracción"
 
 msgctxt "#32186"
 msgid "Initialize Archive File"
-msgstr "Iniciar almacenamiento de archivo"
+msgstr "Iniciar Almacenamiento de Archivo"
 
 msgctxt "#32187"
 msgid "New Version"
-msgstr "Nueva versión"
+msgstr "Nueva Versión"
 
 msgctxt "#32188"
 msgid "Current Version"
-msgstr "Versión actual"
+msgstr "Versión Actual"
 
 msgctxt "#32189"
 msgid "OS Configuration"
@@ -628,11 +628,11 @@ msgstr "Identificación"
 
 msgctxt "#32190"
 msgid "System Name"
-msgstr "Nombre del sistema"
+msgstr "Nombre del Sistema"
 
 msgctxt "#32191"
 msgid "Invalid URL"
-msgstr "URL no válida"
+msgstr "URL No Válida"
 
 msgctxt "#32192"
 msgid "PIN lock"
@@ -640,11 +640,11 @@ msgstr "PIN de bloqueo"
 
 msgctxt "#32193"
 msgid "Enable @DISTRONAME@ Settings PIN Lock"
-msgstr "Activar PIN de bloqueo para los ajustes de @DISTRONAME@"
+msgstr "Activar PIN de Bloqueo para los Ajustes de @DISTRONAME@"
 
 msgctxt "#32194"
 msgid "Change @DISTRONAME@ Settings PIN Lock"
-msgstr "Cambiar PIN de bloqueo de los ajustes de @DISTRONAME@"
+msgstr "Cambiar PIN de Bloqueo de los Ajustes de @DISTRONAME@"
 
 msgctxt "#32196"
 msgid "About"
@@ -664,11 +664,11 @@ msgstr "SSH"
 
 msgctxt "#32202"
 msgid "Use Samba Password Authentication"
-msgstr "Usar autenticación por contraseña para Samba"
+msgstr "Usar Autenticación por Contraseña para Samba"
 
 msgctxt "#32203"
 msgid "Disable SSH Password"
-msgstr "Desactivar contraseña SSH"
+msgstr "Desactivar Contraseña SSH"
 
 msgctxt "#32204"
 msgid "Enable Samba"
@@ -688,7 +688,7 @@ msgstr "Avahi"
 
 msgctxt "#32208"
 msgid "Hidden Wlan"
-msgstr "WLAN oculta"
+msgstr "WLAN Oculta"
 
 msgctxt "#32209"
 msgid "SSH Password"
@@ -704,11 +704,11 @@ msgstr "Cancelar"
 
 msgctxt "#32213"
 msgid "Keep Existing"
-msgstr "Conservar datos existentes"
+msgstr "Conservar Datos Existentes"
 
 msgctxt "#32214"
 msgid "Set Password"
-msgstr "Establecer contraseña"
+msgstr "Establecer Contraseña"
 
 msgctxt "#32215"
 msgid "Workgroup name"
@@ -716,7 +716,7 @@ msgstr "Nombre grupo de trabajo"
 
 msgctxt "#32216"
 msgid "Auto-Share External Drives"
-msgstr "Compartir automáticamente unidades externas"
+msgstr "Compartir Automáticamente Unidades Externas"
 
 msgctxt "#32217"
 msgid "Minimum supported protocol"
@@ -752,11 +752,11 @@ msgstr "Ha habido un error durante el proceso.[CR]No se ha cambiado la contrase�
 
 msgctxt "#32226"
 msgid "Enter new 4 digit PIN"
-msgstr "Introduzca el nuevo PIN de 4 dígitos"
+msgstr "Introducir el nuevo PIN de 4 dígitos"
 
 msgctxt "#32227"
 msgid "Re-enter PIN"
-msgstr "Volver a introducir PIN"
+msgstr "Volver a Introducir PIN"
 
 msgctxt "#32228"
 msgid "Error - PIN codes did not match!"
@@ -780,11 +780,11 @@ msgstr "Error - ¡El código PIN no tiene 4 dígitos!"
 
 msgctxt "#32233"
 msgid "@DISTRONAME@ Settings Locked[CR]Enter 4 digit PIN"
-msgstr "Ajustes de @DISTRONAME@ bloqueados[CR]Introduzca PIN de 4 dígitos"
+msgstr "Ajustes de @DISTRONAME@ bloqueados[CR]Introducir PIN de 4 dígitos"
 
 msgctxt "#32234"
 msgid "Incorrect PIN!"
-msgstr "¡PIN incorrecto!"
+msgstr "¡PIN Incorrecto!"
 
 msgctxt "#32235"
 msgid " attempts remaining."
@@ -792,11 +792,11 @@ msgstr " intentos restantes."
 
 msgctxt "#32236"
 msgid "You have entered an incorrect PIN too many times.[CR][CR]You will need to wait 5 minutes before trying again."
-msgstr "Has introducido un PIN incorrecto demasiadas veces.[CR][CR]Deberás esperar al menos 5 minutos antes de volver a intentarlo."
+msgstr "Se ha introducido un PIN incorrecto demasiadas veces.[CR][CR]Es necesario esperar al menos 5 minutos antes de volver a intentarlo."
 
 msgctxt "#32237"
 msgid "@DISTRONAME@ Settings Locked!"
-msgstr "¡Ajustes de @DISTRONAME@ bloqueados!"
+msgstr "¡Ajustes de @DISTRONAME@ Bloqueados!"
 
 msgctxt "#32238"
 msgid "Time remaining before PIN can be entered: %02d:%02d[CR][CR]Too many previous failed attempts."
@@ -804,7 +804,7 @@ msgstr "Tiempo restante antes de poder introducir el PIN: %02d:%02d[CR][CR]Demas
 
 msgctxt "#32240"
 msgid "Wireless Regulatory Domain"
-msgstr "Dominio regulador inalámbrico"
+msgstr "Dominio Regulador Inalámbrico"
 
 msgctxt "#32300"
 msgid "Welcome to @DISTRONAME@"
@@ -816,7 +816,7 @@ msgstr "Bienvenido"
 
 msgctxt "#32302"
 msgid "This wizard will guide you through the process of setting up your new @DISTRONAME@ installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > @DISTRONAME@ Settings."
-msgstr "Este asistente te guiará a través del proceso de configuración de @DISTRONAME@. Configurará tu ubicación, zona horaria y conexión a Internet.[CR][CR]Estos valores podrán ser modificados luego en Programas > Ajustes de @DISTRONAME@."
+msgstr "Este asistente guiará a través del proceso de configuración de la nueva instalación de @DISTRONAME@: ubicación, zona horaria y conexión a Internet.[CR][CR]Estos valores podrán modificarse más tarde en Programas > Ajustes de @DISTRONAME@."
 
 msgctxt "#32303"
 msgid "Next"
@@ -824,7 +824,7 @@ msgstr "Siguiente"
 
 msgctxt "#32304"
 msgid "To be identified easily on the network, your new @DISTRONAME@ machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
-msgstr "Para ser identificado fácilmente en la red, tu equipo @DISTRONAME@ necesita un nombre.[CR][CR]Elige un nombre significativo - sala de estar, habitación - de esta manera sabrás de que equipo se trata cuando lo veas en la red.[CR][CR]Este nombre se utilizara al configurar servicios de red, como compartir archivos mediante samba."
+msgstr "Para identificarlo fácilmente en la red, el nuevo equipo @DISTRONAME@ necesita un nombre.[CR][CR]Conviene elegir un nombre significativo (como la habitación en la que está) para saber de qué equipo se trata al verlo en la red.[CR][CR]Este nombre se utilizará al configurar servicios de red, como compartir archivos mediante samba."
 
 msgctxt "#32305"
 msgid "Networking"
@@ -832,7 +832,7 @@ msgstr "Redes"
 
 msgctxt "#32306"
 msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, @DISTRONAME@ needs to be connected the Internet.[CR][CR]An Internet connection is also required for @DISTRONAME@ to automatically update itself."
-msgstr "Para la descarga de fondos, banners y miniaturas de tus películas, programas de TV y contenido de streaming de sitios como YouTube, @DISTRONAME@ necesita estar conectado a Internet.[CR][CR]También se requiere una conexión a Internet para que @DISTRONAME@ se actualice automáticamente."
+msgstr "Para la descarga de fondos, banners y miniaturas de las películas, programas de TV y contenido de streaming de sitios como YouTube, @DISTRONAME@ necesita estar conectado a Internet.[CR][CR]También se requiere una conexión a Internet para que @DISTRONAME@ se actualice automáticamente."
 
 msgctxt "#32307"
 msgid "Previous"
@@ -840,7 +840,7 @@ msgstr "Anterior"
 
 msgctxt "#32308"
 msgid "Set Hostname and Timezone:"
-msgstr "Establece el Nombre del equipo y la Zona horaria:"
+msgstr "Establecer el Nombre del Equipo y la Zona Horaria:"
 
 msgctxt "#32309"
 msgid "The following Networks are currently available:"
@@ -852,7 +852,7 @@ msgstr "Idioma:"
 
 msgctxt "#32311"
 msgid "Sharing and Remote Access"
-msgstr "Compartir y acceso remoto"
+msgstr "Compartir y Acceso Remoto"
 
 msgctxt "#32312"
 msgid "@DISTRONAME@ also supports SSH for remote access. This is for advanced users who wish to interact with @DISTRONAME@'s underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]@ROOT_PASSWORD@[/COLOR]."
@@ -860,11 +860,11 @@ msgstr "@DISTRONAME@ soporta SSH para acceso remoto. Esto es para usuarios avanz
 
 msgctxt "#32313"
 msgid "In order to share your files between your computers @DISTRONAME@ has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
-msgstr "Para compartir archivos entre dispositivos @DISTRONAME@ incorpora un servidor samba. Este servidor samba se puede integrar en tu red local accediendo a él de forma habitual con Finder o el Explorador de Windows."
+msgstr "Para compartir archivos entre dispositivos @DISTRONAME@ incorpora un servidor samba. Este servidor samba se puede integrar en la red local accediendo a él de forma habitual con Finder o el Explorador de Windows."
 
 msgctxt "#32316"
 msgid "Configure Services:"
-msgstr "Configurar servicios:"
+msgstr "Configurar Servicios:"
 
 msgctxt "#32317"
 msgid "Thank you"
@@ -872,7 +872,7 @@ msgstr "Gracias"
 
 msgctxt "#32318"
 msgid "Your @DISTRONAME@ installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]@DISTRONAME@ is developed by a dedicated team of developers who work purely in their spare time. Even as a volunteer project, we still have to pay for our internet bandwidth and development resources so if you find @DISTRONAME@ useful we will always appreciate a donation of any amount.[CR][CR]Finally, we hope you enjoy using @DISTRONAME@ as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
-msgstr "Tu instalación de @DISTRONAME@ ahora está completa y estás a punto de entrar a Kodi donde puedes configurar tus colecciones de contenido. Para obtener ayuda con esto, hay una guía disponible en wiki.kodi.tv[CR][CR]@DISTRONAME@ está desarrollado por un equipo dedicado de desarrolladores que trabajan exclusivamente en su tiempo libre. Incluso como proyecto voluntario, aún tenemos que pagar por nuestro ancho de banda de Internet y recursos de desarrollo, así que si encuentras útil @DISTRONAME@ siempre agradeceremos una donación de cualquier cantidad.[CR][CR]Por último, esperamos que disfrutes usando @DISTRONAME@ tanto como nosotros disfrutamos construyéndolo. Si necesita más ayuda, puede encontrar enlaces a nuestro foro de soporte junto con las últimas noticias en nuestro sitio web."
+msgstr "La instalación de @DISTRONAME@ se ha completado y ahora se accederá a Kodi, donde se pueden configurar las colecciones de contenido. Hay una guía disponible en wiki.kodi.tv para obtener ayuda.[CR][CR]@DISTRONAME@ está desarrollado por un equipo dedicado de desarrolladores que trabajan exclusivamente en su tiempo libre. Aunque es un proyecto voluntario, aún tenemos que pagar el ancho de banda de Internet y los recursos de desarrollo, así que si @DISTRONAME@ resulta útil, siempre agradeceremos una donación de cualquier cantidad.[CR][CR]Por último, esperamos que se disfrute usando @DISTRONAME@ tanto como nosotros disfrutamos construyéndolo. Para obtener más ayuda, en nuestro sitio web hay enlaces a nuestro foro de soporte junto con las últimas noticias."
 
 msgctxt "#32319"
 msgid "Cron"
@@ -880,11 +880,11 @@ msgstr "Cron"
 
 msgctxt "#32320"
 msgid "Enable Cron"
-msgstr "Activar cron"
+msgstr "Activar Cron"
 
 msgctxt "#32323"
 msgid "Reset to Defaults"
-msgstr "Restablecer a valores por defecto"
+msgstr "Restablecer a Valores por Defecto"
 
 msgctxt "#32324"
 msgid "Reset System Settings to defaults"
@@ -896,7 +896,7 @@ msgstr "Restablecer @DISTRONAME@ a valores por defecto"
 
 msgctxt "#32326"
 msgid "Are you sure?"
-msgstr "¿Estás seguro?"
+msgstr "¿Seguro?"
 
 msgctxt "#32328"
 msgid "The system must reboot."
@@ -908,7 +908,7 @@ msgstr "Reiniciando en %d segundos"
 
 msgctxt "#32330"
 msgid "Keyboard Type"
-msgstr "Tipo de teclado"
+msgstr "Tipo de Teclado"
 
 msgctxt "#32331"
 msgid "Bluetooth"
@@ -932,11 +932,11 @@ msgstr "No se encontró ningún adaptador Bluetooth."
 
 msgctxt "#32339"
 msgid "No Bluetooth device found. Please put your Bluetooth device into discovery mode[CR]and start the scan"
-msgstr "No se encontró ningún dispositivo Bluetooth. Ponga su dispositivo Bluetooth en modo detección[CR]y comience el escaneo"
+msgstr "No se encontró ningún dispositivo Bluetooth. Poner el dispositivo Bluetooth en modo detección[CR]e iniciar el escaneo"
 
 msgctxt "#32343"
 msgid "Enter the following Key on your Device."
-msgstr "Introduzca la siguiente clave en tu dispositivo."
+msgstr "Introducir la siguiente clave en el dispositivo."
 
 msgctxt "#32344"
 msgid "Enable Bluetooth"
@@ -948,7 +948,7 @@ msgstr "El Bluetooth está desactivado"
 
 msgctxt "#32358"
 msgid "Trust and Connect"
-msgstr "Confiar y conectar"
+msgstr "Confiar y Conectar"
 
 msgctxt "#32362"
 msgid "Check for updates now:"
@@ -964,19 +964,19 @@ msgstr "Actualización disponible"
 
 msgctxt "#32365"
 msgid "Show Update Notifications"
-msgstr "Mostrar notificaciones de actualización"
+msgstr "Mostrar Notificaciones de Actualización"
 
 msgctxt "#32366"
 msgid "Update Download Completed"
-msgstr "Descarga de actualización completada"
+msgstr "Descarga de Actualización Completada"
 
 msgctxt "#32367"
 msgid "Update Extract Complete"
-msgstr "Extracción de actualización completada"
+msgstr "Extracción de Actualización Completada"
 
 msgctxt "#32368"
 msgid "Advanced Network Settings"
-msgstr "Ajustes de red avanzada"
+msgstr "Ajustes de Red Avanzada"
 
 msgctxt "#32369"
 msgid "Wait for network before starting Kodi"
@@ -984,7 +984,7 @@ msgstr "Esperar a la red antes de arrancar Kodi"
 
 msgctxt "#32370"
 msgid "Maximum Wait Time (Sec.)"
-msgstr "Tiempo máximo de espera (seg.)"
+msgstr "Tiempo Máximo de Espera (Seg.)"
 
 msgctxt "#32371"
 msgid "Backup"
@@ -992,23 +992,23 @@ msgstr "Copia de seguridad"
 
 msgctxt "#32372"
 msgid "Create System and Kodi Backup"
-msgstr "Crear copia de seguridad del sistema y Kodi"
+msgstr "Crear Copia de Seguridad del Sistema y Kodi"
 
 msgctxt "#32373"
 msgid "Restore Backup"
-msgstr "Restaurar copia de seguridad"
+msgstr "Restaurar Copia de Seguridad"
 
 msgctxt "#32374"
 msgid "Error: Invalid backup file. Filename must end in: .tar, .tar.bz2, .tar.gz, .tar.xz, or .tar.zst"
-msgstr ""
+msgstr "Error: Archivo de respaldo no válido. El archivo debe terminar en .tar, .tar.bz2, .tar.xz o .tar.zst"
 
 msgctxt "#32375"
 msgid "Backup Progress"
-msgstr "Progreso de copia de seguridad"
+msgstr "Progreso de Copia de Seguridad"
 
 msgctxt "#32376"
 msgid "Submit Log"
-msgstr "Enviar registro"
+msgstr "Enviar Registro"
 
 msgctxt "#32377"
 msgid "Upload latest Kodi log and configs, and view the short URL"
@@ -1024,7 +1024,7 @@ msgstr "¡No hay suficiente espacio de almacenamiento libre para continuar!"
 
 msgctxt "#32380"
 msgid "Restoring system settings requires a reboot. Are you sure you want to restore?"
-msgstr "Para restaurar los ajustes del sistema es necesario reiniciar el sistema. ¿Estás seguro que deseas restaurar?"
+msgstr "Para restaurar los ajustes del sistema es necesario reiniciar el sistema. ¿Seguro que se quiere restaurar?"
 
 msgctxt "#32381"
 msgid "Accept incoming Bluetooth Filetransfer ?"
@@ -1036,35 +1036,35 @@ msgstr "Velocidad"
 
 msgctxt "#32383"
 msgid "Play Files ?"
-msgstr "¿Reproducir archivos?"
+msgstr "¿Reproducir Archivos?"
 
 msgctxt "#32384"
 msgid "OBEX Enabled"
-msgstr "OBEX activado"
+msgstr "OBEX Activado"
 
 msgctxt "#32385"
 msgid "OBEX Upload Folder"
-msgstr "Directorio de subida OBEX"
+msgstr "Directorio de Subida OBEX"
 
 msgctxt "#32386"
 msgid "Keyboard Layout Variant #1"
-msgstr "Variante de distribución de teclado #1"
+msgstr "Variante de Distribución de Teclado #1"
 
 msgctxt "#32387"
 msgid "Keyboard Layout Variant #2"
-msgstr "Variante de distribución de teclado #2"
+msgstr "Variante de Distribución de Teclado #2"
 
 msgctxt "#32388"
 msgid "Enable Standby"
-msgstr "Activar modo en espera"
+msgstr "Activar Modo en Espera"
 
 msgctxt "#32389"
 msgid "Disable Standby"
-msgstr "Desactivar modo en espera"
+msgstr "Desactivar Modo en Espera"
 
 msgctxt "#32390"
 msgid "Settings addon is not yet ready, please try again later."
-msgstr "El complemento de configuración aún no está listo, inténtalo nuevamente más tarde."
+msgstr "El Addon de configuración aún no está listo, inténtalo nuevamente más tarde."
 
 msgctxt "#32393"
 msgid "** SAFE MODE! ** SAFE MODE! ** SAFE MODE! **"
@@ -1072,7 +1072,7 @@ msgstr "** ¡MODO SEGURO! ** ¡MODO SEGURO! ** ¡MODO SEGURO! **"
 
 msgctxt "#32394"
 msgid "@DISTRONAME@ has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://forum.libreelec.tv if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > LibreELEC > System > Submit Log."
-msgstr "@DISTRONAME@ se ha iniciado temporalmente en modo seguro debido a repetidos bloqueos de Kodi.[CR][CR]Ahora puedes investigar la causa de los bloqueos activando ssh o samba.[CR][CR]Puedes acceder a tu instalación original de Kodi a través de \"/storage/.kodi.FAILED\" y el recurso compartido \"Kodi-Failed\" de samba.[CR][CR]Al reiniciar volverá a la instalación original de Kodi.[CR][CR]Ve a https://forum.libreelec.tv si necesitas más ayuda. Al publicar en el foro, se incluye el enlace a tu registro de bloqueo que puedes ver haciendo clic en la opción de registro de bloqueo en Ajustes > LibreELEC > Sistema > Enviar registro."
+msgstr "@DISTRONAME@ se ha iniciado temporalmente en modo seguro debido a repetidos bloqueos de Kodi.[CR][CR]Ahora se puede investigar la causa de los bloqueos activando ssh o samba.[CR][CR]Se puede acceder a la instalación original de Kodi a través de \"/storage/.kodi.FAILED\" y el recurso compartido \"Kodi-Failed\" de samba.[CR][CR]Al reiniciar se volverá a la instalación original de Kodi.[CR][CR]Para obtener más ayuda, ir a https://forum.libreelec.tv. Al publicar en el foro, incluir el enlace al registro de bloqueo, que se puede ver haciendo clic en la opción de registro de bloqueo en Ajustes > LibreELEC > Sistema > Enviar registro."
 
 msgctxt "#32395"
 msgid "Firewall"
@@ -1096,7 +1096,7 @@ msgstr "Público"
 
 msgctxt "#32400"
 msgid "Idle Timeout"
-msgstr "Tiempo de inactividad"
+msgstr "Tiempo de Inactividad"
 
 msgctxt "#32401"
 msgid "Syncing Disks..."
@@ -1112,15 +1112,15 @@ msgstr "Registro"
 
 msgctxt "#32411"
 msgid "Use Persistent Logs"
-msgstr "Usar registro persistente"
+msgstr "Usar Registro Persistente"
 
 msgctxt "#32412"
 msgid "Use Persistent Journal and Log files instead of default volatile ones. Reboot to apply changes."
-msgstr "Utiliza archivos de registro y diario persistentes en lugar de los archivos volátiles predeterminados. Reiniciar para aplicar cambios."
+msgstr "Utiliza archivos de registro y diario persistentes en lugar de los archivos volátiles por defecto. Reiniciar para aplicar cambios."
 
 msgctxt "#32413"
 msgid "Journal Size"
-msgstr "Tamaño de diario"
+msgstr "Tamaño de Diario"
 
 msgctxt "#32414"
 msgid "Set max. size of persistent journal. Reboot to apply changes."
