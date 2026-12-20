@@ -4,7 +4,7 @@
 # Addon Provider: LibreELEC
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-08-06 11:14+0000\n"
+"PO-Revision-Date: 2026-12-15 10:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-services/service-libreelec-settings/ca_es/>\n"
 "Language: ca_es\n"
@@ -12,7 +12,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.13\n"
+"X-Generator: Weblate 2026.12.2\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 
 msgctxt "Addon Summary"
 msgid "@DISTRONAME@ Configuration"
@@ -96,7 +97,7 @@ msgstr "Configura les actualitzacions"
 
 msgctxt "#709"
 msgid "Select the timezone for this device."
-msgstr ""
+msgstr "Seleccioneu la zona horària d'aquest dispositiu."
 
 msgctxt "#710"
 msgid "Configure the Hostname of your @DISTRONAME@ system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
@@ -252,888 +253,888 @@ msgstr "750"
 
 msgctxt "#751"
 msgid "With OBEX filetransfer you can send files, for example movies or pictures over bluetooth to @DISTRONAME@."
-msgstr ""
+msgstr "Amb la transferència de fitxers OBEX podeu enviar fitxers, per exemple pel·lícules o imatges, a @DISTRONAME@ per Bluetooth."
 
 msgctxt "#752"
 msgid "Here you can set the folder location where OBEX file transfer should store incoming files"
-msgstr ""
+msgstr "Aquí podeu definir la carpeta on la transferència de fitxers OBEX ha de desar els fitxers rebuts"
 
 msgctxt "#753"
 msgid "Configure the 1st keyboard software Variant"
-msgstr ""
+msgstr "Configura la variant de la primera disposició del teclat"
 
 msgctxt "#754"
 msgid "Configure the 2nd keyboard software Variant"
-msgstr ""
+msgstr "Configura la variant de la segona disposició del teclat"
 
 msgctxt "#755"
 msgid "Auto share external drives / partitions"
-msgstr ""
+msgstr "Comparteix automàticament les unitats / particions externes"
 
 msgctxt "#756"
 msgid "Disable older SMB protocols by specifying the minimum supported protocol."
-msgstr ""
+msgstr "Inhabilita els protocols SMB més antics especificant el protocol mínim admès."
 
 msgctxt "#757"
 msgid "Disable more recent SMB protocols for backward compatability with legacy clients."
-msgstr ""
+msgstr "Inhabilita els protocols SMB més recents per mantenir la compatibilitat amb clients antics."
 
 msgctxt "#758"
 msgid "NetBIOS group to which the server belongs. Default is WORKGROUP."
-msgstr ""
+msgstr "Grup NetBIOS al qual pertany el servidor. Per defecte és WORKGROUP."
 
 msgctxt "#760"
 msgid "Select an update channel"
-msgstr ""
+msgstr "Selecciona un canal d'actualització"
 
 msgctxt "#761"
 msgid "Enable to allow entering a custom update url"
-msgstr ""
+msgstr "Permet introduir un URL d'actualització personalitzat"
 
 msgctxt "#762"
 msgid "Enter a custom update url (url should be the root of the update files)"
-msgstr ""
+msgstr "Introdueix un URL d'actualització personalitzat (l'URL ha de ser l'arrel dels fitxers d'actualització)"
 
 msgctxt "#770"
 msgid "Select an available version"
-msgstr ""
+msgstr "Selecciona una versió disponible"
 
 msgctxt "#771"
 msgid "The firewall blocks unwanted network traffic. Home (default) allows traffic from private network ranges (192.168.x.x, 172.16.x.x and 10.x.x.x) only. Public blocks all traffic from all networks. Custom uses rules in /storage/.config/iptables. Off disables the firewall."
-msgstr ""
+msgstr "El tallafoc bloqueja el trànsit de xarxa no desitjat. Casa (per defecte) només permet el trànsit dels rangs de xarxa privats (192.168.x.x, 172.16.x.x i 10.x.x.x). Públic bloqueja tot el trànsit de totes les xarxes. Personalitzat utilitza les regles de /storage/.config/iptables. Inactiu inhabilita el tallafoc."
 
 msgctxt "#772"
 msgid "Checking for a new version will submit the installed Distribution, Project, CPU Arch and Version to the update server. This data is also used to report basic statistics for the project. To continue checking for updates while opting-out of stats reporting, disable this option."
-msgstr ""
+msgstr "En comprovar si hi ha una versió nova, s'envien al servidor d'actualitzacions la distribució, el projecte, l'arquitectura de la CPU i la versió instal·lats. Aquestes dades també s'utilitzen per elaborar estadístiques bàsiques del projecte. Per continuar comprovant si hi ha actualitzacions sense enviar estadístiques, inhabiliteu aquesta opció."
 
 msgctxt "#773"
 msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the LibreELEC device connection context menu."
-msgstr ""
+msgstr "Defineix el temps d'inactivitat (en minuts) abans que es desconnectin els dispositius (per defecte és 0, sense límit de temps). S'aplica als dispositius en què s'ha activat «Habilita el mode d'espera» al menú contextual de connexió de dispositius de LibreELEC."
 
 msgctxt "#32001"
 msgid "Services"
-msgstr ""
+msgstr "Serveis"
 
 msgctxt "#32002"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#32003"
 msgid "Interface"
-msgstr ""
+msgstr "Interfície"
 
 msgctxt "#32005"
 msgid "Updates"
-msgstr ""
+msgstr "Actualitzacions"
 
 msgctxt "#32009"
 msgid "Keyboard"
-msgstr ""
+msgstr "Teclat"
 
 msgctxt "#32010"
 msgid "Keyboard Layout"
-msgstr ""
+msgstr "Disposició del teclat"
 
 msgctxt "#32012"
 msgid "Select Action"
-msgstr ""
+msgstr "Selecciona una acció"
 
 msgctxt "#32013"
 msgid "OS Updates"
-msgstr ""
+msgstr "Actualitzacions del sistema operatiu"
 
 msgctxt "#32014"
 msgid "Automatic Updates"
-msgstr ""
+msgstr "Actualitzacions automàtiques"
 
 msgctxt "#32015"
 msgid "Update Channel"
-msgstr ""
+msgstr "Canal d'actualització"
 
 msgctxt "#32016"
 msgid "Show Custom Channels"
-msgstr ""
+msgstr "Mostra els canals personalitzats"
 
 msgctxt "#32017"
 msgid "  - Custom Channel 1"
-msgstr ""
+msgstr "  - Canal personalitzat 1"
 
 msgctxt "#32018"
 msgid "  - Custom Channel 2"
-msgstr ""
+msgstr "  - Canal personalitzat 2"
 
 msgctxt "#32019"
 msgid "  - Custom Channel 3"
-msgstr ""
+msgstr "  - Canal personalitzat 3"
 
 msgctxt "#32020"
 msgid "Available Versions"
-msgstr ""
+msgstr "Versions disponibles"
 
 msgctxt "#32021"
 msgid "Submit Statistics"
-msgstr ""
+msgstr "Envia estadístiques"
 
 msgctxt "#32022"
 msgid "Firmware Updates"
-msgstr ""
+msgstr "Actualitzacions del microprogramari"
 
 msgctxt "#32023"
 msgid "Updating will occur once the system is rebooted."
-msgstr ""
+msgstr "L'actualització es farà quan es reiniciï el sistema."
 
 msgctxt "#32024"
 msgid "Bootloader EEPROM"
-msgstr ""
+msgstr "EEPROM del carregador d'arrencada"
 
 msgctxt "#32025"
 msgid "Update the Raspberry Pi Bootloader EEPROM to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr ""
+msgstr "Actualitza l'EEPROM del carregador d'arrencada de la Raspberry Pi a la darrera versió. Aquesta opció s'inhabilita automàticament després de reiniciar. Reinicieu el sistema per aplicar l'actualització."
 
 msgctxt "#32026"
 msgid "VIA USB3 Firmware"
-msgstr ""
+msgstr "Microprogramari VIA USB3"
 
 msgctxt "#32027"
 msgid "Update the Raspberry Pi VIA USB3 firmware to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr ""
+msgstr "Actualitza el microprogramari VIA USB3 de la Raspberry Pi a la darrera versió. Aquesta opció s'inhabilita automàticament després de reiniciar. Reinicieu el sistema per aplicar l'actualització."
 
 msgctxt "#32028"
 msgid "update from %s to %s"
-msgstr ""
+msgstr "actualització de %s a %s"
 
 msgctxt "#32029"
 msgid "up to date: %s"
-msgstr ""
+msgstr "actualitzat: %s"
 
 msgctxt "#32031"
 msgid "Working..."
-msgstr ""
+msgstr "S'està treballant..."
 
 msgctxt "#32032"
 msgid "Firmware is up to date."
-msgstr ""
+msgstr "El microprogramari està actualitzat."
 
 msgctxt "#32100"
 msgid "Connections"
-msgstr ""
+msgstr "Connexions"
 
 msgctxt "#32101"
 msgid "Network"
-msgstr ""
+msgstr "Xarxa"
 
 msgctxt "#32102"
 msgid "Wireless Networks"
-msgstr ""
+msgstr "Xarxes sense fil"
 
 msgctxt "#32103"
 msgid "Wired Networks"
-msgstr ""
+msgstr "Xarxes amb fil"
 
 msgctxt "#32105"
 msgid "Active"
-msgstr ""
+msgstr "Actiu"
 
 msgctxt "#32106"
 msgid "Username"
-msgstr ""
+msgstr "Nom d'usuari"
 
 msgctxt "#32107"
 msgid "Passphrase"
-msgstr ""
+msgstr "Contrasenya"
 
 msgctxt "#32108"
 msgid "Enable 'tethered' Wireless Access Point"
-msgstr ""
+msgstr "Habilita el punt d'accés sense fil per compartir la connexió"
 
 msgctxt "#32109"
 msgid "Connect Automatically"
-msgstr ""
+msgstr "Connecta automàticament"
 
 msgctxt "#32110"
 msgid "Connection"
-msgstr ""
+msgstr "Connexió"
 
 msgctxt "#32111"
 msgid "IPv4"
-msgstr ""
+msgstr "IPv4"
 
 msgctxt "#32112"
 msgid "IPv6"
-msgstr ""
+msgstr "IPv6"
 
 msgctxt "#32113"
 msgid "IP Address Method"
-msgstr ""
+msgstr "Mètode d'adreça IP"
 
 msgctxt "#32114"
 msgid "IP Address"
-msgstr ""
+msgstr "Adreça IP"
 
 msgctxt "#32115"
 msgid "Subnet Mask"
-msgstr ""
+msgstr "Màscara de subxarxa"
 
 msgctxt "#32116"
 msgid "Default Gateway"
-msgstr ""
+msgstr "Passarel·la per defecte"
 
 msgctxt "#32117"
 msgid "Prefix Length"
-msgstr ""
+msgstr "Longitud del prefix"
 
 msgctxt "#32118"
 msgid "Privacy"
-msgstr ""
+msgstr "Privadesa"
 
 msgctxt "#32119"
 msgid "DNS Servers"
-msgstr ""
+msgstr "Servidors DNS"
 
 msgctxt "#32120"
 msgid "Nameserver #1"
-msgstr ""
+msgstr "Servidor de noms núm. 1"
 
 msgctxt "#32121"
 msgid "Nameserver #2"
-msgstr ""
+msgstr "Servidor de noms núm. 2"
 
 msgctxt "#32122"
 msgid "Nameserver #3"
-msgstr ""
+msgstr "Servidor de noms núm. 3"
 
 msgctxt "#32123"
 msgid "NTP Servers"
-msgstr ""
+msgstr "Servidors NTP"
 
 msgctxt "#32124"
 msgid "Timeserver #1"
-msgstr ""
+msgstr "Servidor horari núm. 1"
 
 msgctxt "#32125"
 msgid "Timeserver #2"
-msgstr ""
+msgstr "Servidor horari núm. 2"
 
 msgctxt "#32126"
 msgid "Timeserver #3"
-msgstr ""
+msgstr "Servidor horari núm. 3"
 
 msgctxt "#32127"
 msgid "DNS Domains"
-msgstr ""
+msgstr "Dominis DNS"
 
 msgctxt "#32128"
 msgid "Domain #1"
-msgstr ""
+msgstr "Domini núm. 1"
 
 msgctxt "#32129"
 msgid "Domain #2"
-msgstr ""
+msgstr "Domini núm. 2"
 
 msgctxt "#32130"
 msgid "Domain #3"
-msgstr ""
+msgstr "Domini núm. 3"
 
 msgctxt "#32140"
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 msgctxt "#32141"
 msgid "Delete"
-msgstr ""
+msgstr "Suprimeix"
 
 msgctxt "#32142"
 msgid "Refresh"
-msgstr ""
+msgstr "Refresca"
 
 msgctxt "#32143"
 msgid "Disconnect"
-msgstr ""
+msgstr "Desconnecta"
 
 msgctxt "#32144"
 msgid "Connect"
-msgstr ""
+msgstr "Connecta"
 
 msgctxt "#32145"
 msgid "Pair"
-msgstr ""
+msgstr "Vincula"
 
 msgctxt "#32146"
 msgid "Hidden Network Name"
-msgstr ""
+msgstr "Nom de la xarxa oculta"
 
 msgctxt "#32147"
 msgid "Wireless Network Passphrase"
-msgstr ""
+msgstr "Contrasenya de la xarxa sense fil"
 
 msgctxt "#32148"
 msgid "Wireless Network Username"
-msgstr ""
+msgstr "Nom d'usuari de la xarxa sense fil"
 
 msgctxt "#32150"
 msgid "Edit"
-msgstr ""
+msgstr "Edita"
 
 msgctxt "#32180"
 msgid "Would you like to update @DISTRONAME@ now?"
-msgstr ""
+msgstr "Voleu actualitzar @DISTRONAME@ ara?"
 
 msgctxt "#32181"
 msgid "Filename"
-msgstr ""
+msgstr "Nom del fitxer"
 
 msgctxt "#32182"
 msgid "Download speed"
-msgstr ""
+msgstr "Velocitat de baixada"
 
 msgctxt "#32183"
 msgid "Time remaining"
-msgstr ""
+msgstr "Temps restant"
 
 msgctxt "#32184"
 msgid "Extract file"
-msgstr ""
+msgstr "Extracció del fitxer"
 
 msgctxt "#32185"
 msgid "Extract speed"
-msgstr ""
+msgstr "Velocitat d'extracció"
 
 msgctxt "#32186"
 msgid "Initialize Archive File"
-msgstr ""
+msgstr "Inicialització del fitxer d'arxiu"
 
 msgctxt "#32187"
 msgid "New Version"
-msgstr ""
+msgstr "Versió nova"
 
 msgctxt "#32188"
 msgid "Current Version"
-msgstr ""
+msgstr "Versió actual"
 
 msgctxt "#32189"
 msgid "OS Configuration"
-msgstr ""
+msgstr "Configuració del sistema operatiu"
 
 msgctxt "#32190"
 msgid "System Name"
-msgstr ""
+msgstr "Nom del sistema"
 
 msgctxt "#32191"
 msgid "Invalid URL"
-msgstr ""
+msgstr "URL no vàlid"
 
 msgctxt "#32192"
 msgid "PIN lock"
-msgstr ""
+msgstr "Bloqueig amb PIN"
 
 msgctxt "#32193"
 msgid "Enable @DISTRONAME@ Settings PIN Lock"
-msgstr ""
+msgstr "Habilita el bloqueig amb PIN de la configuració de @DISTRONAME@"
 
 msgctxt "#32194"
 msgid "Change @DISTRONAME@ Settings PIN Lock"
-msgstr ""
+msgstr "Canvia el bloqueig amb PIN de la configuració de @DISTRONAME@"
 
 msgctxt "#32196"
 msgid "About"
-msgstr ""
+msgstr "Quant a"
 
 msgctxt "#32198"
 msgid "SSID"
-msgstr ""
+msgstr "SSID"
 
 msgctxt "#32200"
 msgid "Samba"
-msgstr ""
+msgstr "Samba"
 
 msgctxt "#32201"
 msgid "SSH"
-msgstr ""
+msgstr "SSH"
 
 msgctxt "#32202"
 msgid "Use Samba Password Authentication"
-msgstr ""
+msgstr "Utilitza l'autenticació amb contrasenya de Samba"
 
 msgctxt "#32203"
 msgid "Disable SSH Password"
-msgstr ""
+msgstr "Inhabilita la contrasenya SSH"
 
 msgctxt "#32204"
 msgid "Enable Samba"
-msgstr ""
+msgstr "Habilita Samba"
 
 msgctxt "#32205"
 msgid "Enable SSH"
-msgstr ""
+msgstr "Habilita SSH"
 
 msgctxt "#32206"
 msgid "Enable Avahi (Zeroconf)"
-msgstr ""
+msgstr "Habilita Avahi (Zeroconf)"
 
 msgctxt "#32207"
 msgid "Avahi"
-msgstr ""
+msgstr "Avahi"
 
 msgctxt "#32208"
 msgid "Hidden Wlan"
-msgstr ""
+msgstr "Xarxa sense fil oculta"
 
 msgctxt "#32209"
 msgid "SSH Password"
-msgstr ""
+msgstr "Contrasenya SSH"
 
 msgctxt "#32210"
 msgid "The default SSH password is widely known and considered insecure.[CR][CR]Setting a personal password is recommended."
-msgstr ""
+msgstr "La contrasenya SSH per defecte és àmpliament coneguda i es considera insegura.[CR][CR]Es recomana definir una contrasenya personal."
 
 msgctxt "#32212"
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel·la"
 
 msgctxt "#32213"
 msgid "Keep Existing"
-msgstr ""
+msgstr "Mantén l'actual"
 
 msgctxt "#32214"
 msgid "Set Password"
-msgstr ""
+msgstr "Defineix la contrasenya"
 
 msgctxt "#32215"
 msgid "Workgroup name"
-msgstr ""
+msgstr "Nom del grup de treball"
 
 msgctxt "#32216"
 msgid "Auto-Share External Drives"
-msgstr ""
+msgstr "Comparteix automàticament les unitats externes"
 
 msgctxt "#32217"
 msgid "Minimum supported protocol"
-msgstr ""
+msgstr "Protocol mínim admès"
 
 msgctxt "#32218"
 msgid "Maximum supported protocol"
-msgstr ""
+msgstr "Protocol màxim admès"
 
 msgctxt "#32220"
 msgid "Bad password!"
-msgstr ""
+msgstr "Contrasenya no vàlida!"
 
 msgctxt "#32221"
 msgid "The entered password is too weak.[CR]SSH password is unchanged."
-msgstr ""
+msgstr "La contrasenya introduïda és massa feble.[CR]La contrasenya SSH no s'ha canviat."
 
 msgctxt "#32222"
 msgid "Password changed!"
-msgstr ""
+msgstr "S'ha canviat la contrasenya!"
 
 msgctxt "#32223"
 msgid "The SSH password has been successfully changed."
-msgstr ""
+msgstr "La contrasenya SSH s'ha canviat correctament."
 
 msgctxt "#32224"
 msgid "Unknown error!"
-msgstr ""
+msgstr "Error desconegut!"
 
 msgctxt "#32225"
 msgid "There was an error during the process.[CR]SSH password is unchanged."
-msgstr ""
+msgstr "S'ha produït un error durant el procés.[CR]La contrasenya SSH no s'ha canviat."
 
 msgctxt "#32226"
 msgid "Enter new 4 digit PIN"
-msgstr ""
+msgstr "Introduïu un PIN nou de 4 dígits"
 
 msgctxt "#32227"
 msgid "Re-enter PIN"
-msgstr ""
+msgstr "Torneu a introduir el PIN"
 
 msgctxt "#32228"
 msgid "Error - PIN codes did not match!"
-msgstr ""
+msgstr "Error: els codis PIN no coincideixen!"
 
 msgctxt "#32229"
 msgid "@DISTRONAME@ Settings PIN lock not set.[CR][CR]Please try again."
-msgstr ""
+msgstr "No s'ha definit el bloqueig amb PIN de la configuració de @DISTRONAME@.[CR][CR]Torneu-ho a provar."
 
 msgctxt "#32230"
 msgid "@DISTRONAME@ Settings PIN lock set."
-msgstr ""
+msgstr "S'ha definit el bloqueig amb PIN de la configuració de @DISTRONAME@."
 
 msgctxt "#32231"
 msgid "Your @DISTRONAME@ Settings PIN lock has been set to:"
-msgstr ""
+msgstr "El PIN de bloqueig de la configuració de @DISTRONAME@ s'ha definit com a:"
 
 msgctxt "#32232"
 msgid "Error - PIN code not 4 digits!"
-msgstr ""
+msgstr "Error: el codi PIN no té 4 dígits!"
 
 msgctxt "#32233"
 msgid "@DISTRONAME@ Settings Locked[CR]Enter 4 digit PIN"
-msgstr ""
+msgstr "Configuració de @DISTRONAME@ bloquejada[CR]Introduïu el PIN de 4 dígits"
 
 msgctxt "#32234"
 msgid "Incorrect PIN!"
-msgstr ""
+msgstr "PIN incorrecte!"
 
 msgctxt "#32235"
 msgid " attempts remaining."
-msgstr ""
+msgstr " intents restants."
 
 msgctxt "#32236"
 msgid "You have entered an incorrect PIN too many times.[CR][CR]You will need to wait 5 minutes before trying again."
-msgstr ""
+msgstr "Heu introduït un PIN incorrecte massa vegades.[CR][CR]Haureu d'esperar 5 minuts abans de tornar-ho a provar."
 
 msgctxt "#32237"
 msgid "@DISTRONAME@ Settings Locked!"
-msgstr ""
+msgstr "Configuració de @DISTRONAME@ bloquejada!"
 
 msgctxt "#32238"
 msgid "Time remaining before PIN can be entered: %02d:%02d[CR][CR]Too many previous failed attempts."
-msgstr ""
+msgstr "Temps restant per poder introduir el PIN: %02d:%02d[CR][CR]Massa intents fallits anteriors."
 
 msgctxt "#32240"
 msgid "Wireless Regulatory Domain"
-msgstr ""
+msgstr "Domini regulador de la xarxa sense fil"
 
 msgctxt "#32300"
 msgid "Welcome to @DISTRONAME@"
-msgstr ""
+msgstr "Us donem la benvinguda a @DISTRONAME@"
 
 msgctxt "#32301"
 msgid "Welcome"
-msgstr ""
+msgstr "Benvinguda"
 
 msgctxt "#32302"
 msgid "This wizard will guide you through the process of setting up your new @DISTRONAME@ installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > @DISTRONAME@ Settings."
-msgstr ""
+msgstr "Aquest assistent us guiarà en el procés de configuració de la nova instal·lació de @DISTRONAME@: definir la ubicació i la zona horària i connectar-vos a Internet.[CR][CR]Aquesta configuració es pot canviar més endavant des de Programes > Configuració de @DISTRONAME@."
 
 msgctxt "#32303"
 msgid "Next"
-msgstr ""
+msgstr "Següent"
 
 msgctxt "#32304"
 msgid "To be identified easily on the network, your new @DISTRONAME@ machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
-msgstr ""
+msgstr "Perquè es pugui identificar fàcilment a la xarxa, la nova màquina @DISTRONAME@ necessita un nom.[CR][CR]Intenteu triar-ne un que tingui sentit, com ara l'habitació on és, per saber quina és quan la vegeu a la xarxa.[CR][CR]Aquest nom s'utilitza en configurar serveis de xarxa, com ara la compartició de fitxers amb Samba."
 
 msgctxt "#32305"
 msgid "Networking"
-msgstr ""
+msgstr "Xarxa"
 
 msgctxt "#32306"
 msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, @DISTRONAME@ needs to be connected the Internet.[CR][CR]An Internet connection is also required for @DISTRONAME@ to automatically update itself."
-msgstr ""
+msgstr "Per baixar fons, bàners i miniatures de les vostres pel·lícules i sèries i per reproduir contingut en línia de llocs com YouTube, cal que @DISTRONAME@ estigui connectat a Internet.[CR][CR]També cal una connexió a Internet perquè @DISTRONAME@ s'actualitzi automàticament."
 
 msgctxt "#32307"
 msgid "Previous"
-msgstr ""
+msgstr "Anterior"
 
 msgctxt "#32308"
 msgid "Set Hostname and Timezone:"
-msgstr ""
+msgstr "Estableix el nom d'amfitrió i la zona horària:"
 
 msgctxt "#32309"
 msgid "The following Networks are currently available:"
-msgstr ""
+msgstr "Les xarxes següents estan disponibles actualment:"
 
 msgctxt "#32310"
 msgid "Language:"
-msgstr ""
+msgstr "Idioma:"
 
 msgctxt "#32311"
 msgid "Sharing and Remote Access"
-msgstr ""
+msgstr "Compartició i accés remot"
 
 msgctxt "#32312"
 msgid "@DISTRONAME@ also supports SSH for remote access. This is for advanced users who wish to interact with @DISTRONAME@'s underlying operating system. The default user is [COLOR blue]root[/COLOR] and the default password is [COLOR blue]@ROOT_PASSWORD@[/COLOR]."
-msgstr ""
+msgstr "@DISTRONAME@ també admet SSH per a l'accés remot. És per a usuaris avançats que vulguin interactuar amb el sistema operatiu subjacent de @DISTRONAME@. L'usuari per defecte és [COLOR blue]root[/COLOR] i la contrasenya per defecte és [COLOR blue]@ROOT_PASSWORD@[/COLOR]."
 
 msgctxt "#32313"
 msgid "In order to share your files between your computers @DISTRONAME@ has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
-msgstr ""
+msgstr "Per compartir fitxers entre els vostres ordinadors, @DISTRONAME@ incorpora un servidor Samba. Aquest servidor Samba es pot integrar a la xarxa local i s'hi pot accedir de la manera habitual amb el Finder o l'Explorador de Windows."
 
 msgctxt "#32316"
 msgid "Configure Services:"
-msgstr ""
+msgstr "Configura els serveis:"
 
 msgctxt "#32317"
 msgid "Thank you"
-msgstr ""
+msgstr "Gràcies"
 
 msgctxt "#32318"
 msgid "Your @DISTRONAME@ installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]@DISTRONAME@ is developed by a dedicated team of developers who work purely in their spare time. Even as a volunteer project, we still have to pay for our internet bandwidth and development resources so if you find @DISTRONAME@ useful we will always appreciate a donation of any amount.[CR][CR]Finally, we hope you enjoy using @DISTRONAME@ as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
-msgstr ""
+msgstr "La instal·lació de @DISTRONAME@ s'ha completat i ara entrareu a Kodi, on podreu configurar les biblioteques multimèdia. Si necessiteu ajuda, hi ha una guia disponible a wiki.kodi.tv[CR][CR]@DISTRONAME@ el desenvolupa un equip dedicat de desenvolupadors que hi treballen exclusivament en el seu temps lliure. Tot i ser un projecte voluntari, hem de pagar l'amplada de banda d'Internet i els recursos de desenvolupament, de manera que, si @DISTRONAME@ us és útil, sempre agrairem un donatiu de qualsevol import.[CR][CR]Finalment, esperem que gaudiu fent servir @DISTRONAME@ tant com nosaltres hem gaudit creant-lo. Si necessiteu més ajuda, trobareu enllaços al fòrum d'assistència i les últimes notícies al nostre lloc web."
 
 msgctxt "#32319"
 msgid "Cron"
-msgstr ""
+msgstr "Cron"
 
 msgctxt "#32320"
 msgid "Enable Cron"
-msgstr ""
+msgstr "Habilita Cron"
 
 msgctxt "#32323"
 msgid "Reset to Defaults"
-msgstr ""
+msgstr "Restableix els valors per defecte"
 
 msgctxt "#32324"
 msgid "Reset System Settings to defaults"
-msgstr ""
+msgstr "Restableix la configuració del sistema als valors per defecte"
 
 msgctxt "#32325"
 msgid "Reset @DISTRONAME@ to defaults"
-msgstr ""
+msgstr "Restableix @DISTRONAME@ als valors per defecte"
 
 msgctxt "#32326"
 msgid "Are you sure?"
-msgstr ""
+msgstr "N'esteu segur?"
 
 msgctxt "#32328"
 msgid "The system must reboot."
-msgstr ""
+msgstr "Cal reiniciar el sistema."
 
 msgctxt "#32329"
 msgid "Rebooting in %d seconds"
-msgstr ""
+msgstr "Es reiniciarà d'aquí a %d segons"
 
 msgctxt "#32330"
 msgid "Keyboard Type"
-msgstr ""
+msgstr "Tipus de teclat"
 
 msgctxt "#32331"
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgctxt "#32333"
 msgid "Connected: "
-msgstr ""
+msgstr "Connectat: "
 
 msgctxt "#32334"
 msgid "Yes"
-msgstr ""
+msgstr "Sí"
 
 msgctxt "#32335"
 msgid "No"
-msgstr ""
+msgstr "No"
 
 msgctxt "#32338"
 msgid "No Bluetooth adapter found."
-msgstr ""
+msgstr "No s'ha trobat cap adaptador Bluetooth."
 
 msgctxt "#32339"
 msgid "No Bluetooth device found. Please put your Bluetooth device into discovery mode[CR]and start the scan"
-msgstr ""
+msgstr "No s'ha trobat cap dispositiu Bluetooth. Poseu el dispositiu Bluetooth en mode de descobriment[CR]i inicieu la cerca"
 
 msgctxt "#32343"
 msgid "Enter the following Key on your Device."
-msgstr ""
+msgstr "Introduïu la clau següent al dispositiu."
 
 msgctxt "#32344"
 msgid "Enable Bluetooth"
-msgstr ""
+msgstr "Habilita el Bluetooth"
 
 msgctxt "#32346"
 msgid "Bluetooth is disabled"
-msgstr ""
+msgstr "El Bluetooth està inhabilitat"
 
 msgctxt "#32358"
 msgid "Trust and Connect"
-msgstr ""
+msgstr "Confia-hi i connecta"
 
 msgctxt "#32362"
 msgid "Check for updates now:"
-msgstr ""
+msgstr "Comprova ara si hi ha actualitzacions:"
 
 msgctxt "#32363"
 msgid "@DISTRONAME@"
-msgstr ""
+msgstr "@DISTRONAME@"
 
 msgctxt "#32364"
 msgid "Update available"
-msgstr ""
+msgstr "Actualització disponible"
 
 msgctxt "#32365"
 msgid "Show Update Notifications"
-msgstr ""
+msgstr "Mostra les notificacions d'actualització"
 
 msgctxt "#32366"
 msgid "Update Download Completed"
-msgstr ""
+msgstr "S'ha completat la baixada de l'actualització"
 
 msgctxt "#32367"
 msgid "Update Extract Complete"
-msgstr ""
+msgstr "S'ha completat l'extracció de l'actualització"
 
 msgctxt "#32368"
 msgid "Advanced Network Settings"
-msgstr ""
+msgstr "Configuració avançada de la xarxa"
 
 msgctxt "#32369"
 msgid "Wait for network before starting Kodi"
-msgstr ""
+msgstr "Espera la xarxa abans d'iniciar Kodi"
 
 msgctxt "#32370"
 msgid "Maximum Wait Time (Sec.)"
-msgstr ""
+msgstr "Temps d'espera màxim (s)"
 
 msgctxt "#32371"
 msgid "Backup"
-msgstr ""
+msgstr "Còpia de seguretat"
 
 msgctxt "#32372"
 msgid "Create System and Kodi Backup"
-msgstr ""
+msgstr "Crea una còpia de seguretat del sistema i de Kodi"
 
 msgctxt "#32373"
 msgid "Restore Backup"
-msgstr ""
+msgstr "Restaura una còpia de seguretat"
 
 msgctxt "#32374"
 msgid "Error: Invalid backup file. Filename must end in: .tar, .tar.bz2, .tar.gz, .tar.xz, or .tar.zst"
-msgstr ""
+msgstr "Error: el fitxer de còpia de seguretat no és vàlid. El nom del fitxer ha d'acabar en: .tar, .tar.bz2, .tar.gz, .tar.xz o .tar.zst"
 
 msgctxt "#32375"
 msgid "Backup Progress"
-msgstr ""
+msgstr "Progrés de la còpia de seguretat"
 
 msgctxt "#32376"
 msgid "Submit Log"
-msgstr ""
+msgstr "Envia el registre"
 
 msgctxt "#32377"
 msgid "Upload latest Kodi log and configs, and view the short URL"
-msgstr ""
+msgstr "Puja l'últim registre i la configuració de Kodi i mostra l'URL curt"
 
 msgctxt "#32378"
 msgid "Upload latest Kodi crash log and configs, and view the short URL"
-msgstr ""
+msgstr "Puja l'últim registre de fallada i la configuració de Kodi i mostra l'URL curt"
 
 msgctxt "#32379"
 msgid "There is not enough free storage space to continue!"
-msgstr ""
+msgstr "No hi ha prou espai d'emmagatzematge lliure per continuar!"
 
 msgctxt "#32380"
 msgid "Restoring system settings requires a reboot. Are you sure you want to restore?"
-msgstr ""
+msgstr "Per restaurar la configuració del sistema cal reiniciar. Segur que voleu restaurar-la?"
 
 msgctxt "#32381"
 msgid "Accept incoming Bluetooth Filetransfer ?"
-msgstr ""
+msgstr "Voleu acceptar la transferència de fitxers per Bluetooth?"
 
 msgctxt "#32382"
 msgid "Speed"
-msgstr ""
+msgstr "Velocitat"
 
 msgctxt "#32383"
 msgid "Play Files ?"
-msgstr ""
+msgstr "Voleu reproduir els fitxers?"
 
 msgctxt "#32384"
 msgid "OBEX Enabled"
-msgstr ""
+msgstr "OBEX habilitat"
 
 msgctxt "#32385"
 msgid "OBEX Upload Folder"
-msgstr ""
+msgstr "Carpeta de pujada d'OBEX"
 
 msgctxt "#32386"
 msgid "Keyboard Layout Variant #1"
-msgstr ""
+msgstr "Variant de la disposició del teclat núm. 1"
 
 msgctxt "#32387"
 msgid "Keyboard Layout Variant #2"
-msgstr ""
+msgstr "Variant de la disposició del teclat núm. 2"
 
 msgctxt "#32388"
 msgid "Enable Standby"
-msgstr ""
+msgstr "Habilita el mode d'espera"
 
 msgctxt "#32389"
 msgid "Disable Standby"
-msgstr ""
+msgstr "Inhabilita el mode d'espera"
 
 msgctxt "#32390"
 msgid "Settings addon is not yet ready, please try again later."
-msgstr ""
+msgstr "El complement de configuració encara no està a punt. Torneu-ho a provar més tard."
 
 msgctxt "#32393"
 msgid "** SAFE MODE! ** SAFE MODE! ** SAFE MODE! **"
-msgstr ""
+msgstr "** MODE SEGUR! ** MODE SEGUR! ** MODE SEGUR! **"
 
 msgctxt "#32394"
 msgid "@DISTRONAME@ has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://forum.libreelec.tv if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > LibreELEC > System > Submit Log."
-msgstr ""
+msgstr "@DISTRONAME@ s'ha iniciat temporalment en mode segur a causa de fallades repetides de Kodi.[CR][CR]Ara podeu investigar la causa de les fallades habilitant SSH o Samba.[CR][CR]Podeu accedir a la instal·lació original de Kodi a \"/storage/.kodi.FAILED\" i al recurs compartit de Samba \"Kodi-Failed\".[CR][CR]Si reinicieu, tornareu a la instal·lació original de Kodi.[CR][CR]Aneu a https://forum.libreelec.tv si necessiteu més ajuda. Quan publiqueu al fòrum, incloeu l'enllaç al registre de fallades, que podeu veure fent clic a l'opció del registre de fallades a Configuració > LibreELEC > Sistema > Envia el registre."
 
 msgctxt "#32395"
 msgid "Firewall"
-msgstr ""
+msgstr "Tallafoc"
 
 msgctxt "#32396"
 msgid "Custom"
-msgstr ""
+msgstr "Personalitzat"
 
 msgctxt "#32397"
 msgid "Off"
-msgstr ""
+msgstr "Inactiu"
 
 msgctxt "#32398"
 msgid "Home"
-msgstr ""
+msgstr "Casa"
 
 msgctxt "#32399"
 msgid "Public"
-msgstr ""
+msgstr "Públic"
 
 msgctxt "#32400"
 msgid "Idle Timeout"
-msgstr ""
+msgstr "Temps d'inactivitat"
 
 msgctxt "#32401"
 msgid "Syncing Disks..."
-msgstr ""
+msgstr "S'estan sincronitzant els discs..."
 
 msgctxt "#32402"
 msgid "Backup is incomplete. An error occurred. See Kodi log for details."
-msgstr ""
+msgstr "La còpia de seguretat és incompleta. S'ha produït un error. Consulteu el registre de Kodi per a més detalls."
 
 msgctxt "#32410"
 msgid "Logging"
-msgstr ""
+msgstr "Registre"
 
 msgctxt "#32411"
 msgid "Use Persistent Logs"
-msgstr ""
+msgstr "Utilitza registres persistents"
 
 msgctxt "#32412"
 msgid "Use Persistent Journal and Log files instead of default volatile ones. Reboot to apply changes."
-msgstr ""
+msgstr "Utilitza un diari i fitxers de registre persistents en lloc dels volàtils per defecte. Reinicieu per aplicar els canvis."
 
 msgctxt "#32413"
 msgid "Journal Size"
-msgstr ""
+msgstr "Mida del diari"
 
 msgctxt "#32414"
 msgid "Set max. size of persistent journal. Reboot to apply changes."
-msgstr ""
+msgstr "Estableix la mida màxima del diari persistent. Reinicieu per aplicar els canvis."
 
 msgctxt "#32415"
 msgid "Disable journald Rate Limit"
-msgstr ""
+msgstr "Inhabilita el límit de freqüència de journald"
 
 msgctxt "#32416"
 msgid "Reboot to apply changes."
-msgstr ""
+msgstr "Reinicieu per aplicar els canvis."
 
 msgctxt "#32417"
 msgid "Sending..."
-msgstr ""
+msgstr "S'està enviant..."
 
 msgctxt "#32418"
 msgid "Log files sent to:"
-msgstr ""
+msgstr "Fitxers de registre enviats a:"
 
 msgctxt "#32419"
 msgid "Error sending log files. Please try again."
-msgstr ""
+msgstr "S'ha produït un error en enviar els fitxers de registre. Torneu-ho a provar."
 
 msgctxt "#32420"
 msgid "Timezone"
-msgstr ""
+msgstr "Zona horària"

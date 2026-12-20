@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: LibreELEC Settings Add-on\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2026-04-23 03:20+0000\n"
+"PO-Revision-Date: 2026-12-15 10:18+0000\n"
 "Last-Translator: wabisabi926 <wabisabi926@foxmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://kodi.weblate.cloud/projects/kodi-add-ons-services/service-libreelec-settings/zh_Hans/>\n"
 "Language: zh_cn\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.17\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "@DISTRONAME@ Configuration"
@@ -56,7 +56,7 @@ msgstr "地址"
 
 msgctxt "#606"
 msgid "Distribution: "
-msgstr "分配： "
+msgstr "发行版： "
 
 msgctxt "#607"
 msgid "Version: "
@@ -64,31 +64,31 @@ msgstr "版本： "
 
 msgctxt "#608"
 msgid "Architecture: "
-msgstr "硬件结构： "
+msgstr "架构： "
 
 msgctxt "#609"
 msgid "LibreELEC is created by a global team of Linux and Kodi enthusiasts who contribute time and effort to manage the project, write code, and provide support. We have fun making it. We hope you have fun using it!"
-msgstr "LibreELEC 由全球范围内的 Linux 与 Kodi 爱好者组成的团队打造，大家投入时间与精力管理项目、编写代码并提供技术支持。我们在开发过程中乐在其中，也希望你能享受使用的乐趣！"
+msgstr "LibreELEC 由全球 Linux 与 Kodi 爱好者组成的团队打造，大家投入时间与精力管理项目、编写代码并提供技术支持。我们在开发过程中乐在其中，也希望您能享受使用的乐趣！"
 
 msgctxt "#610"
 msgid "[B]Support[/B] is provided via our forum:[CR]https://forum.libreelec.tv[CR][CR][B]Documentation[/B] can be read in our wiki:[CR]https://libreelec.wiki[CR][CR][B]Code[/B] can be found on GitHub:[CR]https://github.com/LibreELEC[CR][CR][B]Donations[/B] towards project expenses are accepted via OpenCollective:[CR]https://opencollective.com/libreelec/donate"
-msgstr "[B]支持[/B]可通过我们的论坛获取：[CR]https://forum.libreelec.tv[CR][CR][B]文档[/B]可通过我们的维基查阅：[CR]https://libreelec.wiki[CR][CR][B]代码[/B]可在 GitHub 获取：[CR]https://github.com/LibreELEC[CR][CR][B]捐款[/B]可通过 OpenCollective 捐赠支持：[CR]https://opencollective.com/libreelec/donate"
+msgstr "[B]支持[/B]可通过我们的论坛获取：[CR]https://forum.libreelec.tv[CR][CR][B]文档[/B]可在我们的 wiki 查阅：[CR]https://libreelec.wiki[CR][CR][B]代码[/B]可在 GitHub 获取：[CR]https://github.com/LibreELEC[CR][CR][B]捐赠[/B]（用于项目开支）可通过 OpenCollective 进行：[CR]https://opencollective.com/libreelec/donate"
 
 msgctxt "#700"
 msgid "Configure a hostname, keyboard type, perform a reset, update, or backups and restores"
-msgstr "配置主机名，键盘类型，执行重置，更新或备份和恢复"
+msgstr "配置主机名、键盘类型，执行重置、更新，或进行备份与恢复"
 
 msgctxt "#701"
 msgid "Configure network startup options, NTP and VPNs"
-msgstr "配置网络启动选项，NTP 和 VPN"
+msgstr "配置网络启动选项、NTP 和 VPN"
 
 msgctxt "#702"
 msgid "Manage the Ethernet, Wireless and VPN connections available to the system"
-msgstr "管理系统可用的以太网，无线和 VPN 连接"
+msgstr "管理系统可用的以太网、无线和 VPN 连接"
 
 msgctxt "#703"
 msgid "Configure system services like Samba, SSH, Cron, Avahi and Syslog"
-msgstr "配置 Samba，SSH，Cron，Avahi 和 Syslog 等系统服务"
+msgstr "配置 Samba、SSH、Cron、Avahi 和 Syslog 等系统服务"
 
 msgctxt "#704"
 msgid "Configure and pair Bluetooth devices"
@@ -96,11 +96,11 @@ msgstr "配置和配对蓝牙设备"
 
 msgctxt "#705"
 msgid "Useful information like version and architecture details, support and documentation links, and how to donate and support the project."
-msgstr "有用的信息，如版本和体系结构详细信息，支持和文档链接，以及如何捐赠和支持项目。"
+msgstr "实用信息，如版本与架构详情、支持与文档链接，以及如何捐赠和支持本项目。"
 
 msgctxt "#707"
 msgid "Configure updates"
-msgstr "配置更新源"
+msgstr "配置更新"
 
 msgctxt "#709"
 msgid "Select the timezone for this device."
@@ -108,15 +108,15 @@ msgstr "选择此设备的时区。"
 
 msgctxt "#710"
 msgid "Configure the Hostname of your @DISTRONAME@ system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
-msgstr "配置 @DISTRONAME@ 系统的主机名。 这将用于 Windows 中的 HTPC \\\\主机名和 Mac OS Finder 中的 SMB 服务器名称"
+msgstr "配置 @DISTRONAME@ 系统的主机名。该名称将用作 Windows 中的 HTPC \\\\主机名以及 macOS Finder 中的 SMB 服务器名称"
 
 msgctxt "#711"
 msgid "Configure the 1st keyboard software layout"
-msgstr "配置第 1 个键盘软件布局"
+msgstr "配置第 1 个键盘布局"
 
 msgctxt "#712"
 msgid "Configure the 2nd keyboard software layout"
-msgstr "配置第 2 个键盘软件布局"
+msgstr "配置第 2 个键盘布局"
 
 msgctxt "#713"
 msgid "Configure the physical keyboard type"
@@ -124,19 +124,19 @@ msgstr "配置物理键盘类型"
 
 msgctxt "#714"
 msgid "@DISTRONAME@ can be configured for automatic or manual updates. Automatic updates are available on stable releases and stable release candidates. Automatic update self-disables on beta and development builds"
-msgstr "@DISTRONAME@ 可以配置为自动或手动更新。 自动更新可用于稳定版本和稳定版本候选版本。 自动更新在测试版和开发版本上自行禁用"
+msgstr "@DISTRONAME@ 可配置为自动或手动更新。自动更新适用于稳定版和稳定版候选版；在测试版和开发版上，自动更新会自动禁用"
 
 msgctxt "#715"
 msgid "Set to ON and an on-screen notification will be displayed when a new update is available"
-msgstr "设置为“开启”，当新的更新可用时，将在屏幕上显示通知"
+msgstr "设置为“开启”后，有新的更新可用时将在屏幕上显示通知"
 
 msgctxt "#718"
 msgid "Send boot config files from /flash, kodi.log, kernel log and Samba configs to http://ix.io, and display the short URL"
-msgstr "将启动配置文件从 /flash， kodi.log，内核日志和 Samba 配置发送到 http://ix.io，并显示短链接"
+msgstr "将 /flash 中的引导配置文件、kodi.log、内核日志和 Samba 配置发送到 http://ix.io，并显示短链接"
 
 msgctxt "#719"
 msgid "Send boot config files from /flash, kodi_crash.log, kernel log and Samba configs to http://ix.io, and display the short URL"
-msgstr "将启动配置文件从 /flash，kodi_crash.log，内核日志和 Samba 配置发送到 http://ix.io，并显示短链接"
+msgstr "将 /flash 中的引导配置文件、kodi_crash.log、内核日志和 Samba 配置发送到 http://ix.io，并显示短链接"
 
 msgctxt "#720"
 msgid "Set to ON to enable the Bluetooth service"
@@ -144,7 +144,7 @@ msgstr "设置为“开启”可启用蓝牙服务"
 
 msgctxt "#722"
 msgid "Create a tar archive containing all @DISTRONAME@ and Kodi configuration settings, databases and thumbnail content. Backup files will be stored in /storage/backup/"
-msgstr "创建一个包含所有 @DISTRONAME@ 和 Kodi 配置设置，数据库和缩略图内容的 tar 归档文件。 备份文件将存储在 /storage/backup/ 中"
+msgstr "创建一个 tar 归档文件，包含所有 @DISTRONAME@ 和 Kodi 配置设置、数据库和缩略图内容。备份文件将存储在 /storage/backup/ 中"
 
 msgctxt "#723"
 msgid "Restore a tar archive backup previously created using the backup option above"
@@ -156,7 +156,7 @@ msgid ""
 "Permanently reset @DISTRONAME@ configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
 msgstr ""
 "[COLOR FF00FF00]软重置[/COLOR]\n"
-"将 @DISTRONAME@ 配置永久重置为默认值（也可将 Kodi 重置为默认值，包括您的媒体库，而不会触及媒体 - 音乐/视频等）"
+"将 @DISTRONAME@ 配置永久重置为默认值（同时会将 Kodi 重置为默认状态，包括媒体库；但不会删除您的媒体文件——音乐/视频等）"
 
 msgctxt "#725"
 msgid ""
@@ -172,7 +172,7 @@ msgstr "启用或禁用对无线（WLAN）网络的支持"
 
 msgctxt "#727"
 msgid "Enable a 'tethered' Wireless Access Point. This requires your wireless card (and driver) to support bridging and access point mode. Not all cards are capable."
-msgstr "启用“有线共享”无线接入点。 这要求您的无线网卡（和驱动程序）支持桥接和接入点模式。 并非所有的网卡都支持。"
+msgstr "启用“网络共享”无线接入点。这要求您的无线网卡（及驱动程序）支持桥接和接入点模式，并非所有网卡都具备此能力。"
 
 msgctxt "#728"
 msgid "Configure the Access Point SSID"
@@ -188,23 +188,23 @@ msgstr "启用或禁用对有线（以太网）网络的支持"
 
 msgctxt "#732"
 msgid "Configure the 1st time (NTP) server"
-msgstr "配置第 1 个（NTP）服务器"
+msgstr "配置第 1 个时间（NTP）服务器"
 
 msgctxt "#733"
 msgid "Configure the 2nd time (NTP) server"
-msgstr "配置第 2 个（NTP）服务器"
+msgstr "配置第 2 个时间（NTP）服务器"
 
 msgctxt "#734"
 msgid "Configure the 3rd time (NTP) server"
-msgstr "配置第 3 个（NTP）服务器"
+msgstr "配置第 3 个时间（NTP）服务器"
 
 msgctxt "#736"
 msgid "Set to ON to delay Kodi startup until the network is available. Use this if the OS is booting into Kodi before the network is up and central MySQL databases are accessible."
-msgstr "设置为“开启”可延迟 Kodi 启动，直到网络可用。 如果在网络启动之前操作系统启动到 Kodi 并且可以访问中央 MySQL 数据库，请使用此选项。"
+msgstr "设置为“开启”可延迟 Kodi 启动，直到网络可用。如果操作系统在网络就绪、中央 MySQL 数据库可访问之前就启动了 Kodi，请使用此选项。"
 
 msgctxt "#737"
 msgid "Time in seconds to wait for an established network connection."
-msgstr "等待已建立的网络连接的时间（以秒为单位）。"
+msgstr "等待建立网络连接的时间（秒）。"
 
 msgctxt "#738"
 msgid "Set to ON to enable the embedded Samba (SMB) filesharing service"
@@ -212,7 +212,7 @@ msgstr "设置为“开启”以启用嵌入式 Samba（SMB）文件共享服务
 
 msgctxt "#739"
 msgid "Set to ON to require username/password access to local Samba fileshares"
-msgstr "设置为“开启”以要求用户名/密码访问本地 Samba 文件共享"
+msgstr "设置为“开启”后，访问本地 Samba 共享需输入用户名/密码"
 
 msgctxt "#740"
 msgid "Set the username for Samba sharing"
@@ -224,19 +224,19 @@ msgstr "设置 Samba 共享的密码"
 
 msgctxt "#742"
 msgid "Set to ON to enable the embedded SSH server. The SSH console can be accessed with username 'root' and password '@ROOT_PASSWORD@'."
-msgstr "设置为“开启”以启用嵌入式 SSH 服务器。 SSH 控制台可以使用用户名'root'和密码'@ROOT_PASSWORD@'访问。"
+msgstr "设置为“开启”以启用嵌入式 SSH 服务器。可使用用户名 “root” 和密码 “@ROOT_PASSWORD@” 访问 SSH 控制台。"
 
 msgctxt "#743"
 msgid "Set to ON if you have copied private SSH keys to your HTPC and would like to improve security by disabling SSH username and password authentication."
-msgstr "如果您已将专用 SSH 密钥复制到您的 HTPC 并希望通过禁用 SSH 用户名和密码身份验证来提高安全性，请将其设置为“开启”。"
+msgstr "如果您已将私有 SSH 密钥复制到 HTPC，并希望通过禁用 SSH 用户名和密码认证来提高安全性，请设置为“开启”。"
 
 msgctxt "#744"
 msgid "Set to ON to enable the Avahi (Zeroconf/Bonjour) network discovery service"
-msgstr "设置为“开启”以启用 Avahi（Zeroconf / Bonjour） 网络发现服务"
+msgstr "设置为“开启”以启用 Avahi（Zeroconf/Bonjour）网络发现服务"
 
 msgctxt "#745"
 msgid "Set to ON to enable the cron daemon"
-msgstr "设置为“开启”以启用计划任务守护进程"
+msgstr "设置为“开启”以启用 cron 守护进程"
 
 msgctxt "#746"
 msgid "Set the password for SSH"
@@ -244,7 +244,7 @@ msgstr "设置 SSH 密码"
 
 msgctxt "#747"
 msgid "Enable a PIN for @DISTRONAME@ Settings access"
-msgstr "启用访问 @DISTRONAME@ 设置的 PIN 码"
+msgstr "为 @DISTRONAME@ 设置的访问启用 PIN 码"
 
 msgctxt "#748"
 msgid "Change the PIN Lock for @DISTRONAME@ Settings access"
@@ -252,7 +252,7 @@ msgstr "更改访问 @DISTRONAME@ 设置的 PIN 锁"
 
 msgctxt "#749"
 msgid "Overrride the Wireless Regulatory Domain so radio properties (channels and transmit power) comply with local laws or match the country configuration of your router."
-msgstr "覆盖无线监管域，使无线电属性（信道和传输功率）符合当地法律或与路由器的国家/地区配置相匹配。"
+msgstr "覆盖无线监管域，使无线电属性（信道和发射功率）符合当地法律或与路由器的国家/地区配置相匹配。"
 
 msgctxt "#750"
 msgid "750"
@@ -268,11 +268,11 @@ msgstr "在这里您可以设置 OBEX 文件传输应该存储传入文件的文
 
 msgctxt "#753"
 msgid "Configure the 1st keyboard software Variant"
-msgstr "配置第 1 个键盘软件变种"
+msgstr "配置第 1 个键盘布局变体"
 
 msgctxt "#754"
 msgid "Configure the 2nd keyboard software Variant"
-msgstr "配置第 2 个键盘软件变种"
+msgstr "配置第 2 个键盘布局变体"
 
 msgctxt "#755"
 msgid "Auto share external drives / partitions"
@@ -288,7 +288,7 @@ msgstr "禁用更新的 SMB 协议以实现与旧客户端的向后兼容。"
 
 msgctxt "#758"
 msgid "NetBIOS group to which the server belongs. Default is WORKGROUP."
-msgstr "服务器所属的 NetBIOS 组。 默认是 WORKGROUP。"
+msgstr "服务器所属的 NetBIOS 工作组，默认为 WORKGROUP。"
 
 msgctxt "#760"
 msgid "Select an update channel"
@@ -296,11 +296,11 @@ msgstr "选择一个更新通道"
 
 msgctxt "#761"
 msgid "Enable to allow entering a custom update url"
-msgstr "启用以允许输入自定义更新链接"
+msgstr "启用后可输入自定义更新 URL"
 
 msgctxt "#762"
 msgid "Enter a custom update url (url should be the root of the update files)"
-msgstr "输入自定义更新链接（链接应该是更新文件的根目录）"
+msgstr "输入自定义更新 URL（该 URL 应为更新文件的根目录）"
 
 msgctxt "#770"
 msgid "Select an available version"
@@ -308,15 +308,15 @@ msgstr "选择一个可用的版本"
 
 msgctxt "#771"
 msgid "The firewall blocks unwanted network traffic. Home (default) allows traffic from private network ranges (192.168.x.x, 172.16.x.x and 10.x.x.x) only. Public blocks all traffic from all networks. Custom uses rules in /storage/.config/iptables. Off disables the firewall."
-msgstr "防火墙阻止不需要的网络流量。 主页（默认）仅允许来自专用网络范围（192.168.x.x，172.16.x.x和10.x.x.x）的流量。 公共阻止来自所有网络的所有流量。 自定义使用 /storage/.config/iptables 中的规则。 关闭将禁用防火墙。"
+msgstr "防火墙会阻止不需要的网络流量。“家庭”（默认）仅允许来自私有网络范围（192.168.x.x、172.16.x.x 和 10.x.x.x）的流量。“公共”阻止来自所有网络的所有流量。“自定义”使用 /storage/.config/iptables 中的规则。“关闭”将禁用防火墙。"
 
 msgctxt "#772"
 msgid "Checking for a new version will submit the installed Distribution, Project, CPU Arch and Version to the update server. This data is also used to report basic statistics for the project. To continue checking for updates while opting-out of stats reporting, disable this option."
-msgstr "检查新版本会将已安装的分发，项目，CPU Arch 和版本提交给更新服务器。此数据还用于报告项目的基本统计信息。要在选择退出统计信息报告时继续检查更新，请禁用此选项。"
+msgstr "检查新版本时会将已安装的发行版、项目、CPU 架构和版本号提交到更新服务器。这些数据也用于统计项目的基本信息。如果希望在退出统计上报的同时继续检查更新，请禁用此选项。"
 
 msgctxt "#773"
 msgid "Set the idle timeout (in minutes) before devices will be disconnected (defaults to 0 for no timeout). Applies to devices where \"Enable Standby\" has been activated in the LibreELEC device connection context menu."
-msgstr "设置设备断开连接前的空闲超时（分钟，默认为 0 表示无超时）。适用于已在 LibreELEC 设备连接上下文菜单中激活了“启用待机”的设备。"
+msgstr "设置设备断开连接前的空闲超时（分钟，默认为 0 表示无超时）。适用于已在 LibreELEC 设备连接上下文菜单中启用了“启用待机”的设备。"
 
 msgctxt "#32001"
 msgid "Services"
@@ -380,7 +380,7 @@ msgstr "可用版本"
 
 msgctxt "#32021"
 msgid "Submit Statistics"
-msgstr "提交系统统计信息"
+msgstr "提交统计信息"
 
 msgctxt "#32022"
 msgid "Firmware Updates"
@@ -388,15 +388,15 @@ msgstr "固件更新"
 
 msgctxt "#32023"
 msgid "Updating will occur once the system is rebooted."
-msgstr "将在系统重启时更新。"
+msgstr "系统重启后将进行更新。"
 
 msgctxt "#32024"
 msgid "Bootloader EEPROM"
-msgstr "EEPROM 引导加载程序"
+msgstr "引导加载程序 EEPROM"
 
 msgctxt "#32025"
 msgid "Update the Raspberry Pi Bootloader EEPROM to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr "更新树莓派 EEPROM 引导加载程序到最新版本。 重新启动后此选项将自动禁用。 重新启动系统以应用更新。"
+msgstr "将树莓派引导加载程序 EEPROM 更新至最新版本。此选项会在重启后自动禁用，重启系统以应用更新。"
 
 msgctxt "#32026"
 msgid "VIA USB3 Firmware"
@@ -404,7 +404,7 @@ msgstr "VIA USB3 固件"
 
 msgctxt "#32027"
 msgid "Update the Raspberry Pi VIA USB3 firmware to the latest version. This option is automatically disabled after rebooting. Reboot the system to apply the update."
-msgstr "更新树莓派 VIA USB3 固件到最新版本。此选项将再重启后自动禁用。重启系统以应用此更新。"
+msgstr "将树莓派 VIA USB3 固件更新至最新版本。此选项会在重启后自动禁用，重启系统以应用更新。"
 
 msgctxt "#32028"
 msgid "update from %s to %s"
@@ -412,15 +412,15 @@ msgstr "从 %s 更新到 %s"
 
 msgctxt "#32029"
 msgid "up to date: %s"
-msgstr "更新到: %s"
+msgstr "已是最新：%s"
 
 msgctxt "#32031"
 msgid "Working..."
-msgstr ""
+msgstr "正在处理……"
 
 msgctxt "#32032"
 msgid "Firmware is up to date."
-msgstr ""
+msgstr "固件已是最新版本。"
 
 msgctxt "#32100"
 msgid "Connections"
@@ -440,7 +440,7 @@ msgstr "有线网络"
 
 msgctxt "#32105"
 msgid "Active"
-msgstr "激活"
+msgstr "活动"
 
 msgctxt "#32106"
 msgid "Username"
@@ -452,7 +452,7 @@ msgstr "密码"
 
 msgctxt "#32108"
 msgid "Enable 'tethered' Wireless Access Point"
-msgstr "启用“网络中继”无线接入点"
+msgstr "启用“网络共享”无线接入点"
 
 msgctxt "#32109"
 msgid "Connect Automatically"
@@ -472,7 +472,7 @@ msgstr "IPv6"
 
 msgctxt "#32113"
 msgid "IP Address Method"
-msgstr "IP 地址方式"
+msgstr "IP 地址获取方式"
 
 msgctxt "#32114"
 msgid "IP Address"
@@ -584,7 +584,7 @@ msgstr "编辑"
 
 msgctxt "#32180"
 msgid "Would you like to update @DISTRONAME@ now?"
-msgstr "你想要现在更新 @DISTRONAME@ 吗？"
+msgstr "您现在要更新 @DISTRONAME@ 吗？"
 
 msgctxt "#32181"
 msgid "Filename"
@@ -600,15 +600,15 @@ msgstr "剩余时间"
 
 msgctxt "#32184"
 msgid "Extract file"
-msgstr "提取文件"
+msgstr "解压文件"
 
 msgctxt "#32185"
 msgid "Extract speed"
-msgstr "提取速度"
+msgstr "解压速度"
 
 msgctxt "#32186"
 msgid "Initialize Archive File"
-msgstr "初始化存档文件"
+msgstr "初始化归档文件"
 
 msgctxt "#32187"
 msgid "New Version"
@@ -628,7 +628,7 @@ msgstr "系统名称"
 
 msgctxt "#32191"
 msgid "Invalid URL"
-msgstr "无效链接"
+msgstr "无效的 URL"
 
 msgctxt "#32192"
 msgid "PIN lock"
@@ -660,11 +660,11 @@ msgstr "SSH"
 
 msgctxt "#32202"
 msgid "Use Samba Password Authentication"
-msgstr "使用 Samba 密码验证"
+msgstr "使用 Samba 密码认证"
 
 msgctxt "#32203"
 msgid "Disable SSH Password"
-msgstr "禁用 SSH 密码"
+msgstr "禁用 SSH 密码认证"
 
 msgctxt "#32204"
 msgid "Enable Samba"
@@ -676,7 +676,7 @@ msgstr "启用 SSH"
 
 msgctxt "#32206"
 msgid "Enable Avahi (Zeroconf)"
-msgstr "启用 Avahi (Zeroconf)"
+msgstr "启用 Avahi（Zeroconf）"
 
 msgctxt "#32207"
 msgid "Avahi"
@@ -684,7 +684,7 @@ msgstr "Avahi"
 
 msgctxt "#32208"
 msgid "Hidden Wlan"
-msgstr "隐藏的 Wlan"
+msgstr "隐藏的 WLAN"
 
 msgctxt "#32209"
 msgid "SSH Password"
@@ -692,7 +692,7 @@ msgstr "SSH 密码"
 
 msgctxt "#32210"
 msgid "The default SSH password is widely known and considered insecure.[CR][CR]Setting a personal password is recommended."
-msgstr "默认的 SSH 密码已广为人知，因此它并不安全[CR][CR]建议为 SSH 设定一个自己的密码。"
+msgstr "默认的 SSH 密码已广为人知，并不安全[CR][CR]建议设置一个自己的密码。"
 
 msgctxt "#32212"
 msgid "Cancel"
@@ -700,7 +700,7 @@ msgstr "取消"
 
 msgctxt "#32213"
 msgid "Keep Existing"
-msgstr "保持现有"
+msgstr "保留现有"
 
 msgctxt "#32214"
 msgid "Set Password"
@@ -748,7 +748,7 @@ msgstr "执行过程出现错误。[CR]SSH 密码未更改。"
 
 msgctxt "#32226"
 msgid "Enter new 4 digit PIN"
-msgstr "输入 4 位数 PIN 码"
+msgstr "输入 4 位 PIN 码"
 
 msgctxt "#32227"
 msgid "Re-enter PIN"
@@ -756,7 +756,7 @@ msgstr "重新输入 PIN 码"
 
 msgctxt "#32228"
 msgid "Error - PIN codes did not match!"
-msgstr "错误 - PIN 码不匹配！"
+msgstr "错误：PIN 码不匹配！"
 
 msgctxt "#32229"
 msgid "@DISTRONAME@ Settings PIN lock not set.[CR][CR]Please try again."
@@ -764,27 +764,27 @@ msgstr "@DISTRONAME@ 设置 PIN 锁未设定。[CR][CR]请重试。"
 
 msgctxt "#32230"
 msgid "@DISTRONAME@ Settings PIN lock set."
-msgstr "@DISTRONAME@ 设置 PIN 锁设定。"
+msgstr "@DISTRONAME@ 设置 PIN 锁已设置。"
 
 msgctxt "#32231"
 msgid "Your @DISTRONAME@ Settings PIN lock has been set to:"
-msgstr "你的 @DISTRONAME@ 设置 PIN 锁已设定为："
+msgstr "您的 @DISTRONAME@ 设置 PIN 锁已设置为："
 
 msgctxt "#32232"
 msgid "Error - PIN code not 4 digits!"
-msgstr "错误 - PIN 码非 4 位数字！"
+msgstr "错误：PIN 码不是 4 位数字！"
 
 msgctxt "#32233"
 msgid "@DISTRONAME@ Settings Locked[CR]Enter 4 digit PIN"
-msgstr "@DISTRONAME@ 设置已锁定[CR]输入 4 位数字 PIN"
+msgstr "@DISTRONAME@ 设置已锁定[CR]输入 4 位 PIN 码"
 
 msgctxt "#32234"
 msgid "Incorrect PIN!"
-msgstr "错误的 PIN！"
+msgstr "PIN 码错误！"
 
 msgctxt "#32235"
 msgid " attempts remaining."
-msgstr " 次可尝试。"
+msgstr " 次尝试机会。"
 
 msgctxt "#32236"
 msgid "You have entered an incorrect PIN too many times.[CR][CR]You will need to wait 5 minutes before trying again."
@@ -796,7 +796,7 @@ msgstr "@DISTRONAME@ 设置已锁定！"
 
 msgctxt "#32238"
 msgid "Time remaining before PIN can be entered: %02d:%02d[CR][CR]Too many previous failed attempts."
-msgstr "可输入 PIN 需等待时间：%02d:%02d[CR][CR]之前失败次数过多。"
+msgstr "距离可输入 PIN 还剩：%02d:%02d[CR][CR]之前失败次数过多。"
 
 msgctxt "#32240"
 msgid "Wireless Regulatory Domain"
@@ -812,15 +812,15 @@ msgstr "欢迎"
 
 msgctxt "#32302"
 msgid "This wizard will guide you through the process of setting up your new @DISTRONAME@ installation - setting your location, timezone and connecting you to the internet.[CR][CR]These settings can be changed later by navigating to Programs > @DISTRONAME@ Settings."
-msgstr "该向导将引导您完成设置新的 @DISTRONAME@ 安装过程-设置您的位置，时区并将您连接到互联网。.[CR][CR]这些设置稍后可以通过导航到程序> @DISTRONAME@ 设置进行更改。"
+msgstr "该向导将引导您完成新 @DISTRONAME@ 系统的配置：设置位置、时区，并连接到互联网。[CR][CR]这些设置稍后可通过“程序 > @DISTRONAME@ 设置”更改。"
 
 msgctxt "#32303"
 msgid "Next"
-msgstr "下一个"
+msgstr "下一步"
 
 msgctxt "#32304"
 msgid "To be identified easily on the network, your new @DISTRONAME@ machine needs a name.[CR][CR]Try to choose something meaningful - like the room it's in - so you'll know what it is when you see it on the network.[CR][CR]This name is used when configuring network services, like file sharing using samba."
-msgstr "要在网络上轻松识别，您的新 @DISTRONAME@ 机器需要一个名称。[CR][CR]尝试选择一些有意义的东西 - 比如它所在的房间 - 这样当你在网络上看见它的时候你就能知道它是什么。.[CR][CR]此名称用于配置网络服务，如使用 samba 进行文件共享。"
+msgstr "为了让您的新 @DISTRONAME@ 设备在网络上易于识别，需要为它取一个名称。[CR][CR]尽量选一个有意义的名称——比如它所在的房间——这样在网络上看到它时就能认出来。[CR][CR]该名称会用于配置网络服务，例如通过 Samba 进行文件共享。"
 
 msgctxt "#32305"
 msgid "Networking"
@@ -828,11 +828,11 @@ msgstr "网络"
 
 msgctxt "#32306"
 msgid "In order to download backdrops, banners and thumbnails for your movies and TV shows and to stream online content from sites like YouTube, @DISTRONAME@ needs to be connected the Internet.[CR][CR]An Internet connection is also required for @DISTRONAME@ to automatically update itself."
-msgstr "为了下载电影和电视剧的背景，横幅和缩略图，以及从 YouTube 等网站传输在线内容，@DISTRONAME@ 需要连接互联网。[CR][CR] @DISTRONAME@ 也需要互联网连接来自动更新。"
+msgstr "为了下载电影和剧集的背景图、横幅和缩略图，以及串流播放 YouTube 等网站的在线内容，@DISTRONAME@ 需要连接互联网。[CR][CR]@DISTRONAME@ 的自动更新同样需要互联网连接。"
 
 msgctxt "#32307"
 msgid "Previous"
-msgstr "上一个"
+msgstr "上一步"
 
 msgctxt "#32308"
 msgid "Set Hostname and Timezone:"
@@ -844,7 +844,7 @@ msgstr "以下网络当前可用："
 
 msgctxt "#32310"
 msgid "Language:"
-msgstr "语言:"
+msgstr "语言："
 
 msgctxt "#32311"
 msgid "Sharing and Remote Access"
@@ -856,7 +856,7 @@ msgstr "@DISTRONAME@ 还支持 SSH 远程访问。这适用于希望与 @DISTRON
 
 msgctxt "#32313"
 msgid "In order to share your files between your computers @DISTRONAME@ has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
-msgstr "为了在您的计算机之间共享您的文件 @DISTRONAME@ 已经包含了一个 samba 服务器。 通过使用 Finder 或 Windows 资源管理器以熟悉的方式访问此 samba 服务器可以集成到您的本地网络中。"
+msgstr "为了在您的各台计算机之间共享文件，@DISTRONAME@ 内置了 Samba 服务器。您可以通过 Finder 或 Windows 资源管理器以熟悉的方式访问它，从而将其集成到本地网络中。"
 
 msgctxt "#32316"
 msgid "Configure Services:"
@@ -868,7 +868,7 @@ msgstr "谢谢您"
 
 msgctxt "#32318"
 msgid "Your @DISTRONAME@ installation is now complete and you are about to enter Kodi where you can set up your media libraries. For help with this, there is a guide available at wiki.kodi.tv[CR][CR]@DISTRONAME@ is developed by a dedicated team of developers who work purely in their spare time. Even as a volunteer project, we still have to pay for our internet bandwidth and development resources so if you find @DISTRONAME@ useful we will always appreciate a donation of any amount.[CR][CR]Finally, we hope you enjoy using @DISTRONAME@ as much as we've enjoyed building it. If you need any more help, you can find links to our support forum along with latest news at our website."
-msgstr "您的 @DISTRONAME@ 现已安装完成，您将进入 Kodi，可以设置媒体资料库。相关帮助，请访问 wiki.kodi.tv[CR][CR]@DISTRONAME@ 由专门的团队开发，他们纯粹在业余时间工作。作为一个志愿者项目，我们仍然需要为互联网带宽和开发资源付费。因此，如果您觉得 @DISTRONAME@ 有用，期待并感谢您捐赠支持。[CR][CR]最后，我们希望您喜欢使用 @DISTRONAME@ 就像我们喜欢创建它一样。可以通过我们网站的支持论坛获取更多帮助以及最新消息。"
+msgstr "您的 @DISTRONAME@ 已安装完成，接下来将进入 Kodi，您可以在那里设置媒体库。如需帮助，请参阅 wiki.kodi.tv 上的指南。[CR][CR]@DISTRONAME@ 由一群敬业的开发者利用业余时间开发。尽管是志愿者项目，我们仍需支付网络带宽和开发资源的费用；如果您觉得 @DISTRONAME@ 有用，任何金额的捐赠我们都深表感谢。[CR][CR]最后，希望您使用 @DISTRONAME@ 的体验，能像我们开发它时一样愉快。如需更多帮助，可在我们的网站上找到支持论坛的链接和最新消息。"
 
 msgctxt "#32319"
 msgid "Cron"
@@ -900,7 +900,7 @@ msgstr "系统必须重启。"
 
 msgctxt "#32329"
 msgid "Rebooting in %d seconds"
-msgstr "在 %d 秒内重启"
+msgstr "将在 %d 秒后重启"
 
 msgctxt "#32330"
 msgid "Keyboard Type"
@@ -928,7 +928,7 @@ msgstr "未找到蓝牙适配器。"
 
 msgctxt "#32339"
 msgid "No Bluetooth device found. Please put your Bluetooth device into discovery mode[CR]and start the scan"
-msgstr "找不到蓝牙设备。 请将您的蓝牙设备置于发现模式[CR]并开始扫描"
+msgstr "未找到蓝牙设备。请将您的蓝牙设备置于发现模式[CR]并开始扫描"
 
 msgctxt "#32343"
 msgid "Enter the following Key on your Device."
@@ -940,7 +940,7 @@ msgstr "启用蓝牙"
 
 msgctxt "#32346"
 msgid "Bluetooth is disabled"
-msgstr "蓝牙被禁用"
+msgstr "蓝牙已禁用"
 
 msgctxt "#32358"
 msgid "Trust and Connect"
@@ -956,7 +956,7 @@ msgstr "@DISTRONAME@"
 
 msgctxt "#32364"
 msgid "Update available"
-msgstr "更新可用"
+msgstr "有可用更新"
 
 msgctxt "#32365"
 msgid "Show Update Notifications"
@@ -964,7 +964,7 @@ msgstr "显示更新通知"
 
 msgctxt "#32366"
 msgid "Update Download Completed"
-msgstr "更新下载完毕"
+msgstr "更新包下载完成"
 
 msgctxt "#32367"
 msgid "Update Extract Complete"
@@ -976,7 +976,7 @@ msgstr "高级网络设置"
 
 msgctxt "#32369"
 msgid "Wait for network before starting Kodi"
-msgstr "在开始 Kodi 之前等待网络"
+msgstr "启动 Kodi 前等待网络"
 
 msgctxt "#32370"
 msgid "Maximum Wait Time (Sec.)"
@@ -996,7 +996,7 @@ msgstr "恢复备份"
 
 msgctxt "#32374"
 msgid "Error: Invalid backup file. Filename must end in: .tar, .tar.bz2, .tar.gz, .tar.xz, or .tar.zst"
-msgstr ""
+msgstr "错误：备份文件无效。文件名后缀必须是：.tar、.tar.bz2、.tar.gz、.tar.xz 或 .tar.zst"
 
 msgctxt "#32375"
 msgid "Backup Progress"
@@ -1020,7 +1020,7 @@ msgstr "没有足够的空闲存储空间来继续！"
 
 msgctxt "#32380"
 msgid "Restoring system settings requires a reboot. Are you sure you want to restore?"
-msgstr "恢复系统设置需要重启。 你确定要恢复吗？"
+msgstr "恢复系统设置需要重启。您确定要恢复吗？"
 
 msgctxt "#32381"
 msgid "Accept incoming Bluetooth Filetransfer ?"
@@ -1068,7 +1068,7 @@ msgstr "** 安全模式！ ** 安全模式！ ** 安全模式！ **"
 
 msgctxt "#32394"
 msgid "@DISTRONAME@ has temporarily started in safe mode due to repeated Kodi crashes.[CR][CR]You may now investigate the cause of the crashes by enabling ssh or Samba.[CR][CR]Your original Kodi installation can be accessed via \"/storage/.kodi.FAILED\" and the Samba \"Kodi-Failed\" share.[CR][CR]Rebooting will return to your original Kodi installation.[CR][CR]Go to https://forum.libreelec.tv if you require further assistance. When posting to the forum include the link to your crash log which can be viewed by clicking the crash log option in Settings > LibreELEC > System > Submit Log."
-msgstr "由于 Kodi 反复的崩溃，@DISTRONAME@ 暂时以安全模式启动。[CR][CR]您现在可以通过启用 ssh 或 Samba 来查看崩溃的原因。[CR][CR]您原来的 Kodi 安装可以通过 “/storage/.kodi.FAILED” 和 Samba“Kodi-Failed” 共享。[CR][CR]重新启动将返回到您原来的 Kodi 安装。[CR][CR]如果你需要进一步的帮助，请转到 https://forum.libreelec.tv。 在发布到论坛时，包含链接到您的崩溃日志，可通过单击设置> LibreELEC >系统>提交日志中的崩溃日志选项查看该日志。"
+msgstr "由于 Kodi 反复崩溃，@DISTRONAME@ 已暂时以安全模式启动。[CR][CR]您现在可以通过启用 SSH 或 Samba 来排查崩溃原因。[CR][CR]您原来的 Kodi 安装可通过 “/storage/.kodi.FAILED” 以及 Samba 的 “Kodi-Failed” 共享访问。[CR][CR]重启后将回到您原来的 Kodi 安装。[CR][CR]如需进一步帮助，请访问 https://forum.libreelec.tv。在论坛发帖时请附上崩溃日志链接，可通过“设置 > LibreELEC > 系统 > 提交日志”中的崩溃日志选项查看。"
 
 msgctxt "#32395"
 msgid "Firewall"
@@ -1096,15 +1096,15 @@ msgstr "空闲超时"
 
 msgctxt "#32401"
 msgid "Syncing Disks..."
-msgstr "正在同步磁盘..."
+msgstr "正在同步磁盘……"
 
 msgctxt "#32402"
 msgid "Backup is incomplete. An error occurred. See Kodi log for details."
-msgstr "备份不完整。发生了一个错误。详细信息见 Kodi 日志。"
+msgstr "备份未完成：发生错误，详情请查看 Kodi 日志。"
 
 msgctxt "#32410"
 msgid "Logging"
-msgstr "登录中"
+msgstr "日志"
 
 msgctxt "#32411"
 msgid "Use Persistent Logs"
@@ -1112,27 +1112,27 @@ msgstr "使用持久日志"
 
 msgctxt "#32412"
 msgid "Use Persistent Journal and Log files instead of default volatile ones. Reboot to apply changes."
-msgstr "使用持久日志和日志文件，而不是默认的易失性日志和日志文件。重新启动以应用更改。"
+msgstr "使用持久化的 journal 与日志文件，替代默认的易失性日志。重启后生效。"
 
 msgctxt "#32413"
 msgid "Journal Size"
-msgstr "日志大小"
+msgstr "journal 大小"
 
 msgctxt "#32414"
 msgid "Set max. size of persistent journal. Reboot to apply changes."
-msgstr "设置持久日志文件最大值。重新启动以应用更改。"
+msgstr "设置持久化 journal 的最大大小。重启后生效。"
 
 msgctxt "#32415"
 msgid "Disable journald Rate Limit"
-msgstr "禁用日志速率限制"
+msgstr "禁用 journald 速率限制"
 
 msgctxt "#32416"
 msgid "Reboot to apply changes."
-msgstr "重新启动以应用更改。"
+msgstr "重启后生效。"
 
 msgctxt "#32417"
 msgid "Sending..."
-msgstr "正在发送..."
+msgstr "正在发送……"
 
 msgctxt "#32418"
 msgid "Log files sent to:"
