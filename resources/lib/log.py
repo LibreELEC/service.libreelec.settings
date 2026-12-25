@@ -65,13 +65,18 @@ def log_function(level=_DEFAULT):
         @wraps(function)
         def _log_function_2(*args, **kwargs):
             try:
-                _log(f'{header}-', level)
-                for arg in args:
-                    _log(f'{header}< {pprint.pformat(arg)}', level)
-                for key, value in kwargs.items():
-                    _log(f'{header}< {key}={pprint.pformat(value)}', level)
+                if not (level == DEBUG and _NO_DEBUG_ENV):
+                    _log(f'{header}-', level)
+                    for arg in args:
+                        _log(f'{header}< {pprint.pformat(arg)}', level)
+                    for key, value in kwargs.items():
+                        _log(f'{header}< {key}={pprint.pformat(value)}', level)
+
                 result = function(*args, **kwargs)
-                _log(f'{header}> {pprint.pformat(result)}', level)
+
+                if not (level == DEBUG and _NO_DEBUG_ENV):
+                    _log(f'{header}> {pprint.pformat(result)}', level)
+
                 return result
             except ravel.ErrorReturn:
                 # a handler reporting a dbus error to the other end - ravel turns
