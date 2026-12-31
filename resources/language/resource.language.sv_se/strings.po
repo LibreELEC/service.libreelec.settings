@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: LibreELEC Settings Add-on\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
-"PO-Revision-Date: 2026-11-03 06:59+0000\n"
+"PO-Revision-Date: 2026-12-31 07:54+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-services/service-libreelec-settings/sv_se/>\n"
 "Language: sv_se\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "@DISTRONAME@ Configuration"
@@ -66,7 +66,7 @@ msgstr "Arkitektur: "
 
 msgctxt "#609"
 msgid "LibreELEC is created by a global team of Linux and Kodi enthusiasts who contribute time and effort to manage the project, write code, and provide support. We have fun making it. We hope you have fun using it!"
-msgstr "LibreELEC är skapat av ett globalt team bestående av Linux- och Kodientusianster. De bidrar på olika sätt med tid, kod, projekthantering eller support. Vi har haft kul under tiden vi skapar det. Hoppas du har kul när du använder det!"
+msgstr "LibreELEC skapas av ett globalt team av Linux- och Kodi-entusiaster som bidrar med tid och kraft för att hantera projektet, skriva kod och ge support. Vi tycker att det är roligt att skapa det. Vi hoppas att du också tycker om att använda det!"
 
 msgctxt "#610"
 msgid "[B]Support[/B] is provided via our forum:[CR]https://forum.libreelec.tv[CR][CR][B]Documentation[/B] can be read in our wiki:[CR]https://libreelec.wiki[CR][CR][B]Code[/B] can be found on GitHub:[CR]https://github.com/LibreELEC[CR][CR][B]Donations[/B] towards project expenses are accepted via OpenCollective:[CR]https://opencollective.com/libreelec/donate"
@@ -74,7 +74,7 @@ msgstr "[B]Support[/B] tillhandahålls via vårt forum:[CR]https://forum.libreel
 
 msgctxt "#700"
 msgid "Configure a hostname, keyboard type, perform a reset, update, or backups and restores"
-msgstr "Konfigurera hostname, tangentbordstyp, återställ allt, uppdatera eller hantera backup och återställning"
+msgstr "Konfigurera ett värdnamn och tangentbordstyp, återställ, uppdatera samt säkerhetskopiera och återställ"
 
 msgctxt "#701"
 msgid "Configure network startup options, NTP and VPNs"
@@ -106,7 +106,7 @@ msgstr "Välj tidszonen för denna enhet."
 
 msgctxt "#710"
 msgid "Configure the Hostname of your @DISTRONAME@ system. This will be used for the HTPC \\\\hostname in Windows and SMB server name in the Mac OS Finder"
-msgstr "Ange värdnamnet för ditt @DISTRONAME@-system. Detta kommer användas för enhetems \\\\värnamn i Windows och SMB-servernamn i Mac OS Finder"
+msgstr "Ange värdnamnet för ditt @DISTRONAME@-system. Det används som HTPC-värdnamn i Windows och som SMB-servernamn i macOS Finder."
 
 msgctxt "#711"
 msgid "Configure the 1st keyboard software layout"
@@ -146,7 +146,7 @@ msgstr "Skapa ett tar-arkiv som innehåller alla @DISTRONAME@- och Kodi-inställ
 
 msgctxt "#723"
 msgid "Restore a tar archive backup previously created using the backup option above"
-msgstr "Återställer ett tidigare skapat tar-arkiv, som är skapad med backup-alternativet ovan"
+msgstr "Återställ ett tidigare skapat tar-arkiv med säkerhetskopian ovan"
 
 msgctxt "#724"
 msgid ""
@@ -154,7 +154,7 @@ msgid ""
 "Permanently reset @DISTRONAME@ configuration to defaults (resets also Kodi to default including your library. your media - music/videos/etc are not touched)"
 msgstr ""
 "[COLOR FF00FF00]MJUK ÅTERSTÄLLNING[/COLOR]\n"
-"Återställer @DISTRONAME@-konfigurationen permanent till standardinställningarna (återställer även Kodi och biblioteket till standardinställningarna. Dina medier, som musik och videor, påverkas inte)."
+"Nollställer @DISTRONAME@-inställningar till standardinställningar (Nollställer även Kodi till standardinställningar inklusive bibliotek. Dina media såsom musik/videos/etc påverkas inte)"
 
 msgctxt "#725"
 msgid ""
@@ -162,7 +162,7 @@ msgid ""
 "Permanently reset @DISTRONAME@ and Kodi configuration to defaults (everything in your storage partition will be deleted)"
 msgstr ""
 "[COLOR FFFF0000]HÅRD ÅTERSTÄLLNING[/COLOR]\n"
-"Återställer @DISTRONAME@- och Kodi-konfigurationen permanent till standardinställningarna (allt på lagringspartitionen raderas)."
+"Nollställer @DISTRONAME@- och Kodi-inställningar till standardinställningar. (Allt som är lagrat i din storage-partition kommer att raderas!)"
 
 msgctxt "#726"
 msgid "Enable or disable support for Wireless (WLAN) networks"
@@ -170,7 +170,7 @@ msgstr "Aktivera eller inaktivera stöd för trådlöst (WLAN) nätverk"
 
 msgctxt "#727"
 msgid "Enable a 'tethered' Wireless Access Point. This requires your wireless card (and driver) to support bridging and access point mode. Not all cards are capable."
-msgstr "Aktivera 'tethered' Trådlös Accespunkt. Denna funktion kräver att trådlöst nätverkskort (och drivrutin) stödjer bryggning. Vissa kort stödjer inte funtionen."
+msgstr "Aktivera en trådlös åtkomstpunkt med internetdelning. Funktionen kräver att det trådlösa nätverkskortet och drivrutinen har stöd för bryggning. Alla kort har inte det stödet."
 
 msgctxt "#728"
 msgid "Configure the Access Point SSID"
@@ -306,7 +306,7 @@ msgstr "Välj en version"
 
 msgctxt "#771"
 msgid "The firewall blocks unwanted network traffic. Home (default) allows traffic from private network ranges (192.168.x.x, 172.16.x.x and 10.x.x.x) only. Public blocks all traffic from all networks. Custom uses rules in /storage/.config/iptables. Off disables the firewall."
-msgstr "Brandväggen blockerar oönskad trafik. Home tillåter (som standard) endast trafik från privata nätverksspan (192.168.x.x, 172.16.x.x, 10.x.x.x). Public blockerar all trafik från alla nätverk. Custom använder regler från /storage/.config/iptables. Av stänger av brandväggen."
+msgstr "Brandväggen blockerar oönskad trafik. Home tillåter som standard endast trafik från privata nätverksområden (192.168.x.x, 172.16.x.x och 10.x.x.x). Public blockerar all trafik från alla nätverk. Custom använder regler i /storage/.config/iptables. Av stänger av brandväggen."
 
 msgctxt "#772"
 msgid "Checking for a new version will submit the installed Distribution, Project, CPU Arch and Version to the update server. This data is also used to report basic statistics for the project. To continue checking for updates while opting-out of stats reporting, disable this option."
@@ -570,15 +570,15 @@ msgstr "Dolt nätverksnamn"
 
 msgctxt "#32147"
 msgid "Wireless Network Passphrase"
-msgstr "Trådlöst nätverk lösenordsfras"
+msgstr "Trådlös nätverkslösenfras"
 
 msgctxt "#32148"
 msgid "Wireless Network Username"
-msgstr "Trådlöst nätverk användarnamn"
+msgstr "Trådlöst nätverksanvändarnamn"
 
 msgctxt "#32150"
 msgid "Edit"
-msgstr "Ändra"
+msgstr "Redigera"
 
 msgctxt "#32180"
 msgid "Would you like to update @DISTRONAME@ now?"
@@ -682,7 +682,7 @@ msgstr "Avahi"
 
 msgctxt "#32208"
 msgid "Hidden Wlan"
-msgstr "Dolt Wlan"
+msgstr "Dolt WLAN"
 
 msgctxt "#32209"
 msgid "SSH Password"
@@ -802,7 +802,7 @@ msgstr "Wireless Regulatory Domain"
 
 msgctxt "#32300"
 msgid "Welcome to @DISTRONAME@"
-msgstr "Välkommern till @DISTRONAME@"
+msgstr "Välkommen till @DISTRONAME@"
 
 msgctxt "#32301"
 msgid "Welcome"
@@ -854,7 +854,7 @@ msgstr "@DISTRONAME@ stödjer SSH för fjärranslutning. Detta är för avancera
 
 msgctxt "#32313"
 msgid "In order to share your files between your computers @DISTRONAME@ has incorporated a samba server. This samba server can be integrated into your local network by accessing it in a familiar way with Finder or Windows Explorer."
-msgstr "För att kunan dela filer mellan datorer har @DISTRONAME@ en integrerad Samba server. Detta kan du använda för att enkelt bläddra dig fram med Mac OS Finder eller Windows utforskare."
+msgstr "För att kunna dela filer mellan dina datorer har @DISTRONAME@ en inbyggd Samba-server. Den kan integreras i ditt lokala nätverk och nås på vanligt sätt med Finder eller Utforskaren i Windows."
 
 msgctxt "#32316"
 msgid "Configure Services:"
@@ -902,7 +902,7 @@ msgstr "Omstart sker om %d sekunder"
 
 msgctxt "#32330"
 msgid "Keyboard Type"
-msgstr "Tangenrbordstyp"
+msgstr "Tangentbordstyp"
 
 msgctxt "#32331"
 msgid "Bluetooth"
@@ -986,11 +986,11 @@ msgstr "Backup"
 
 msgctxt "#32372"
 msgid "Create System and Kodi Backup"
-msgstr "Skapa System- och Kodi-backup"
+msgstr "Säkerhetskopiera system och Kodi"
 
 msgctxt "#32373"
 msgid "Restore Backup"
-msgstr "Återställ backup"
+msgstr "Återställ säkerhetskopia"
 
 msgctxt "#32374"
 msgid "Error: Invalid backup file. Filename must end in: .tar, .tar.bz2, .tar.gz, .tar.xz, or .tar.zst"
@@ -1014,7 +1014,7 @@ msgstr "Ladda upp senaste Kodi Crashlogg och konfiguration, och visa en kort-URL
 
 msgctxt "#32379"
 msgid "There is not enough free storage space to continue!"
-msgstr "Det saknas ledigt lagringutrymme för att fortsätta!"
+msgstr "Det finns inte tillräckligt med ledigt lagringsutrymme för att fortsätta!"
 
 msgctxt "#32380"
 msgid "Restoring system settings requires a reboot. Are you sure you want to restore?"
